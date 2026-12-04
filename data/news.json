@@ -1,41 +1,230 @@
 {
-  "updated": "2026-12-04T08:52:00.019599+00:00",
+  "updated": "2026-12-04T17:43:49.845520+00:00",
   "items": [
     {
-      "title": "Banks, finance watchdogs struggle to mitigate growing cyber risks",
-      "link": "https://www.rappler.com/technology/banks-finance-watchdogs-struggle-mitigate-growing-cyber-risks/",
-      "description": "Regulators and banking lobbying groups say financial firms are struggling to keep pace with the speed of evolving cyber and quantum security threats and launching joint efforts to address risks",
-      "date": "2026-12-04T08:42:41+00:00",
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "description": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "date": "2026-12-04T17:30:14+00:00",
       "source": "Rappler",
       "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/10/ai-reuters-2026-10-scaled.jpg?resize=75%2C75&crop=442px%2C0px%2C1893px%2C1893px"
+      "image": "https://www.youtube.com/embed/O_l-PdRzAiM"
+    },
+    {
+      "title": "DDS killings share same patterns with drug war – ICC expert witness",
+      "link": "https://www.rappler.com/philippines/dds-killings-same-patterns-drug-war-icc-witness-philip-alston/",
+      "description": "'It was clear that there were individuals who were prepared to use violent means to implement or to ensure that the mayor's will was implemented,' says former United Nations special rapporteur Philip Alston",
+      "date": "2026-12-04T17:24:05+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/philip-alston-duterte-icc-trial-december-4-2026-003-scaled.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Legarda, Leviste charged with plunder, graft",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574671/legarda-leviste-charged-plunder-graft",
+      "description": "The Office of the Ombudsman has formally filed before the Sandiganbayan plunder and graft charges against Sen. Loren Legarda, her son Batangas Rep. Leandro Leviste and former energy secretary Alfonso Cusi in connection with P35.8 billion worth of solar energy contracts.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Philippines ‘slightly improves’ in human development",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574673/philippines-slightly-improves-human-development",
+      "description": "The Philippines ranked 119th out of 193 countries in human development, after recording a slight improvement in its standing, according to a 2026 report by the United Nations Development Program.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Forex exec: Martin aide delivered P18 billion in 360 suitcases",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574674/forex-exec-martin-aide-delivered-p18-billion-360-suitcases",
+      "description": "Around 360 suitcases, supposedly containing cash totaling P18 billion, were delivered by an alleged staff of former House speaker Martin Romualdez to a money exchange firm so it could be converted into checks issued to a company linked to the suspended lawmaker, a witness told the Sandiganbayan.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "CBCP urges white ribbons on Christmas trees vs corruption",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574675/cbcp-urges-white-ribbons-christmas-trees-vs-corruption",
+      "description": "The&nbsp;Catholic Bishops&rsquo; Conference of the Philippines (CBCP)&nbsp;yesterday asked the public to include white ribbons in putting up their Christmas trees amid corruption in the country.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Pump price hikes loom next week",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574677/pump-price-hikes-loom-next-week",
+      "description": "After four straight rounds of rollbacks, domestic pump prices are expected to go up next week amid lingering oil supply risks in the Middle East.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "BIR mum on Marcos’ P203 billion estate tax",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574678/bir-mum-marcos-p203-billion-estate-tax",
+      "description": "Days after the deadline for collecting the Marcos family&rsquo;s P203-billion estate tax lapsed, the Bureau of Internal Revenue (BIR) remained mum on what it plans to do with the demandable amount.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "VP Sara’s Senate testimony spawns protests from opposing camps",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574681/vp-saras-senate-testimony-spawns-protests-opposing-camps",
+      "description": "Supporters and detractors of Vice President Sara Duterte trooped to the Senate yesterday as she appeared for the first time in her impeachment trial.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Inflation slows to 7.4 percent in November",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574682/inflation-slows-74-percent-november",
+      "description": "Inflation eased in November, driven by slower increases in fuel and food prices, according to the Philippine Statistics Authority (PSA).",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Ex-UN rapporteur testifies on DDS killings",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574684/ex-un-rapporteur-testifies-dds-killings",
+      "description": "A former United Nations special rapporteur testified on the alleged killings by the so-called Davao death squad or DDS, during the continuation of the crimes against humanity trial of former president Rodrigo Duterte at the International Criminal Court (ICC) yesterday.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "BSP assures public of sufficient cash supply for Christmas",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574686/bsp-assures-public-sufficient-cash-supply-christmas",
+      "description": "The Bangko Sentral ng Pilipinas (BSP) has assured the public of an adequate supply of banknotes and coins to meet the anticipated surge in demand for cash during the Christmas season.",
+      "date": "2026-12-04T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
     },
     {
       "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
       "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
       "description": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
-      "date": "2026-12-04T08:38:18+00:00",
+      "date": "2026-12-04T15:20:40+00:00",
       "source": "Rappler",
       "category": "news",
-      "image": "https://www.youtube.com/embed/3TFSlaJTWmI"
+      "image": "https://www.youtube.com/embed/QKmKnCg7o7A"
     },
     {
-      "title": "FACT CHECK: Duterte did not describe ICC as ‘defender’ of countries during trial",
-      "link": "https://www.rappler.com/newsbreak/fact-check/rodrigo-duterte-icc-defender-during-trial/",
-      "description": "The statements do not appear in any transcript of Duterte's ICC proceedings; the audio was added to court footage to make it appear that Duterte made the remarks during his trial",
-      "date": "2026-12-04T08:30:00+00:00",
+      "title": "Automatic class suspensions, and other things to know about new rules",
+      "link": "https://www.rappler.com/philippines/class-suspension-guidelines-deped-ched-tesda-december-2026/",
+      "description": "Automatic face-to-face class suspensions do not need separate declarations from local government units. Meanwhile, school heads should coordinate with LGUs in order to make granular decisions.",
+      "date": "2026-12-04T15:05:38+00:00",
       "source": "Rappler",
       "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-29.jpg?resize=75%2C75&crop_strategy=attention"
+      "image": "https://www.rappler.com/tachyon/2026/12/risk-assessment-form-001.jpg?resize=75%2C75&crop_strategy=attention"
     },
     {
-      "title": "Watch all speeches, panel discussions at Social Good Summit: WE, THE HUMANS",
-      "link": "https://www.rappler.com/moveph/social-good-summit-recordings-speeches-panel-discussions-sessions-2026/",
-      "description": "Rappler+ members can now access all the recordings of the main hall sessions and conversations at the summit – all about how humans can thrive amid the unrelenting pace of AI development",
-      "date": "2026-12-04T08:17:12+00:00",
+      "title": "Sara Duterte distances finances from husband’s | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-4-2026/",
+      "description": "Today’s headlines: Sara Duterte, Loren Legarda, Rodrigo Duterte",
+      "date": "2026-12-04T14:00:00+00:00",
       "source": "Rappler",
       "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/11/sgs-soft-edits-maria-fight-back-november-20-2026-006-scaled.jpg?resize=75%2C75&crop=310px%2C0px%2C1707px%2C1707px"
+      "image": ""
+    },
+    {
+      "title": "Sara Duterte denies Gencorp declaration was an error, prosecution calls it admission",
+      "link": "https://www.rappler.com/philippines/sara-duterte-insists-gencorp-declaration-saln-not-error/",
+      "description": "One prosecutor says her confirmation of her ties to Gencorp is proof she violated the Constitution",
+      "date": "2026-12-04T13:01:01+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.youtube.com/embed/NzV1WK3E8NQ"
+    },
+    {
+      "title": "Pioneer champions the power of bayanihan through ‘Together, We Can’ campaign",
+      "link": "https://bworldonline.com/spotlight/2026/12/04/798876/pioneer-champions-the-power-of-bayanihan-through-together-we-can-campaign/",
+      "description": "In uncertain times, Pioneer reminds Filipinos that while life&#8217;s challenges may be inevitable, facing them alone doesn&#8217;t have&#8230;",
+      "date": "2026-12-04T11:30:49+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Pioneer-1-OL-300x158.jpg"
+    },
+    {
+      "title": "Sara Duterte discloses 2 dollar accounts",
+      "link": "https://www.rappler.com/philippines/sara-duterte-discloses-2-dollar-accounts-impeachment-trial/",
+      "description": "Duterte says at her impeachment trial that the balances in her foreign remittances accounts were factored in her SALNs",
+      "date": "2026-12-04T11:04:51+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "IDOL SA NEGOSYO launches maiden issue, bringing together the Philippines’ business leaders and entrepreneurs",
+      "link": "https://bworldonline.com/spotlight/2026/12/04/798866/idol-sa-negosyo-launches-maiden-issue-bringing-together-the-philippines-business-leaders-and-entrepreneurs/",
+      "description": "Business leaders, entrepreneurs, company founders, and prominent personalities from various industries gathered at the Versailles Tent of Novotel&#8230;",
+      "date": "2026-12-04T10:40:00+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/2.-Founders-Associate-Editors-and-Contributing-Writers-OL-300x200.jpg"
+    },
+    {
+      "title": "UP Baguio’s first int’l faculty member resigns, cites months without pay",
+      "link": "https://www.rappler.com/philippines/luzon/university-philippines-baguio-first-international-faculty-resigns-salary-delays/",
+      "description": "UP Baguio cites regulatory requirements, pledges just compensation, and creates a technical working group to address employment and compensation issues",
+      "date": "2026-12-04T10:39:17+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "OECD lowers Philippine growth forecasts for 2026, 2027",
+      "link": "https://bworldonline.com/top-stories/2026/12/04/798774/oecd-lowers-philippine-growth-forecasts-for-2026-2027/",
+      "description": "By Justine Irish D. Tabile, Senior Reporter The Organisation for Economic Co-operation and Development (OECD) lowered its growth&#8230;",
+      "date": "2026-12-04T10:30:48+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/301126_Adjusted-Mall-Hours-JR-4-300x200.jpg"
+    },
+    {
+      "title": "Dionela, Maki, Mariah Deborah, and more lead The Cozy Cove Fest 2027 lineup in Baguio",
+      "link": "https://bworldonline.com/uncategorized/2026/12/04/798859/dionela-maki-mariah-deborah-and-more-lead-the-cozy-cove-fest-2027-lineup-in-baguio/",
+      "description": "From intimate live sessions to a bigger stage at Camp John Hay, Nine Degrees North brings its celebration&#8230;",
+      "date": "2026-12-04T10:30:32+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/TCCF-2027-OMNIBUS-POSTER-OL-240x300.jpg"
+    },
+    {
+      "title": "Revisiting ICC witness Philip Alston’s Davao death squad findings",
+      "link": "https://www.rappler.com/philippines/icc-witness-philip-alston-davao-death-squad-findings/",
+      "description": "Former UN special rapporteur Philip Alston, the second ICC witness, describes Davao City as a 'hotbed of extrajudicial killings' in a report following his 2007 visit to the Philippines",
+      "date": "2026-12-04T10:01:38+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/2007-02-13T120000Z_681599904_GM1DUPHGXBAA_RTRMADP_3_PHILIPPINES.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Prosecution accuses Sara Duterte of falsification over property declarations in SALN",
+      "link": "https://www.rappler.com/philippines/prosecution-accuses-sara-duterte-falsification-property-declarations-saln/",
+      "description": "The prosecution questions Duterte for declaring in her SALN an acquisition cost for properties that were gifted or passed down to her by parents",
+      "date": "2026-12-04T09:57:26+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.youtube.com/embed/DQ87_D-hvd0"
+    },
+    {
+      "title": "VP Sara blames missing documents for errors in wealth disclosures",
+      "link": "https://bworldonline.com/the-nation/2026/12/04/798777/vp-sara-blames-missing-documents-for-errors-in-wealth-disclosures/",
+      "description": "By Francessca S. Abalos Vice-President Sara Duterte-Carpio admitted errors in her statements of assets, liabilities and net worth&#8230;",
+      "date": "2026-12-04T09:17:11+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/041226_VP-SARA-Witness-JR-9-300x200.jpg"
     },
     {
       "title": "Schools to follow three-tier class suspension framework",
@@ -54,42 +243,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/04/CHINA-ROBOTS-ATHLETICS-300x200.jpg"
-    },
-    {
-      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
-      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
-      "description": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
-      "date": "2026-12-04T08:05:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.youtube.com/embed/gYQu0quJOmU"
-    },
-    {
-      "title": "SPECIAL COVERAGE: ICC trial of Rodrigo Duterte",
-      "link": "https://www.rappler.com/philippines/video-special-coverage-panel-discussion-icc-trial-rodrigo-duterte/",
-      "description": "Rappler brings live updates, analysis, and commentary from reporters and experts",
-      "date": "2026-12-04T08:05:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.youtube.com/embed/gYQu0quJOmU"
-    },
-    {
-      "title": "How The Addlib turned Sunday classes into an enduring dance community",
-      "link": "https://www.rappler.com/people/artists/addlib-dance-community/",
-      "description": "Nearly two decades on, The Addlib continues to nurture dancers of every skill level — helping beginners and returning artists alike rediscover their passion",
-      "date": "2026-12-04T08:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/Dance-2-Addlib-2026-scaled.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Sara Duterte: I was paid to endorse 12 products from 2013 to 2019",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574608/sara-duterte-i-was-paid-endorse-12-products-2013-2019",
-      "description": "Vice President Sara Duterte was paid to endorse 12 products from 2013 to 2019, including during her 2016-to-2019 term as mayor of Davao City, she told the Senate impeachment court on Friday, December 4.",
-      "date": "2026-12-04T07:50:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
     },
     {
       "title": "Hong Kong court finds three guilty of model’s gruesome murder",
@@ -119,42 +272,6 @@
       "image": "https://bworldonline.com/wp-content/uploads/2025/12/north-korea-nuclear-sub-reuters-300x200.jpg"
     },
     {
-      "title": "Here’s how SM is shaping the future of commerce and lifestyle in Cebu",
-      "link": "https://www.rappler.com/brandrap/sm-cebu-city-community-development/",
-      "description": "SM expands spaces and local opportunities for business, leisure, and entertainment in Cebu",
-      "date": "2026-12-04T07:27:43+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/SM-1.png?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "The humans Pax Silica could displace: Inside Sapang Kawayan",
-      "link": "https://www.rappler.com/newsbreak/in-depth/humans-pax-silica-could-displace-inside-sapang-kawayan-tarlac/",
-      "description": "A look inside the sitio where members of the Aeta Hungey tribe live and will be affected by the planned Pax Silica AI technology and manufacturing hub",
-      "date": "2026-12-04T07:14:53+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/IMG_2994-scaled.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "VP Sara refutes unexplained wealth claim, distances self from husband’s finances",
-      "link": "https://www.rappler.com/philippines/sara-duterte-refutes-unexplained-wealth-allegation-distances-mans-carpio-finances/",
-      "description": "Duterte says she and her husband gradually agreed to manage their finances separately but the prosecution cites Duterte's own admission that she and Mans Carpio have no prenuptial agreement for separation of property.",
-      "date": "2026-12-04T06:39:04+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.youtube.com/embed/Ad4slQtpXF0"
-    },
-    {
-      "title": "Duterte says parents’ separation explains Davao properties",
-      "link": "https://bworldonline.com/the-nation/2026/12/04/798777/duterte-says-parents-separation-explains-davao-properties/",
-      "description": "By Francessca S. Abalos Vice-President Sara Duterte-Carpio on Friday said properties listed in her wealth declarations came from&#8230;",
-      "date": "2026-12-04T06:17:11+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/041226_VP-SARA-Witness-JR-9-300x200.jpg"
-    },
-    {
       "title": "Philippine inflation eases to 7.4% on rate hikes, oil retreat",
       "link": "https://bworldonline.com/bloomberg/2026/12/04/798769/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat/",
       "description": "Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel&#8230;",
@@ -173,22 +290,13 @@
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/Globe-facade-Full-shot-OL-205x300.jpg"
     },
     {
-      "title": "Escudero reminds senator-judges to stay politically neutral as Sara Duterte testifies",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574588/escudero-reminds-senator-judges-stay-politically-neutral-sara-duterte-testifies",
-      "description": "Senate impeachment court presiding officer Francis Escudero on Friday, December 4, reminded senator-judges to observe political neutrality as Vice President Sara Duterte takes the witness stand in her impeachment trial.",
-      "date": "2026-12-04T02:59:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "VP Sara Duterte testifies in own impeachment trial",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574399/vp-sara-duterte-testifies-own-impeachment-trial",
-      "description": "Vice President Sara Duterte arrived at the Senate on Friday, December 4, to testify in her impeachment trial, where she is expected to answer allegations of unexplained wealth and questions about her family&#39;s business interests.",
-      "date": "2026-12-04T01:50:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
+      "title": "Scam calls surge to 3.4 million in PH in 2026 — Whoscall PH Scam Report",
+      "link": "https://bworldonline.com/spotlight/2026/12/04/798845/scam-calls-surge-to-3-4-million-in-ph-in-2026-whoscall-ph-scam-report/",
+      "description": "Whoscall flagged about 3.4 million scam-related calls in the Philippines from January 1 to November 27, 2026. Across&#8230;",
+      "date": "2026-12-04T04:00:34+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Whoscall-4-1-OL-300x225.jpg"
     },
     {
       "title": "Tesla, SpaceX yet to agree on mega merger",
@@ -245,22 +353,13 @@
       "image": "https://bworldonline.com/wp-content/uploads/2024/12/VP-Sara-Duterte-1-300x200.jpg"
     },
     {
-      "title": "Inflation eases to 7.4% in November 2026",
-      "link": "https://www.philstar.com/business/2026/12/04/2574575/inflation-eases-74-november-2026",
-      "description": "Headline inflation slowed to 7.4% in November, easing by 0.4 percentage points from the 7.8% posted in October.",
-      "date": "2026-12-04T01:20:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "LIVE Coverage: Sara Duterte takes witness stand at impeachment trial, Dec. 4",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574571/live-coverage-sara-duterte-takes-witness-stand-impeachment-trial-dec-4",
-      "description": "Follow the the trial, in context and in real time as the vice president faces senators of the impeachment court.",
-      "date": "2026-12-04T00:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
+      "title": "JINS opens 10th Philippine store, marks bigger vision for nationwide expansion",
+      "link": "https://bworldonline.com/spotlight/2026/12/04/798848/jins-opens-10th-philippine-store-marks-bigger-vision-for-nationwide-expansion/",
+      "description": "Tokyo-born eyewear brand JINS brings its Japanese sensibility, craftsmanship, and convenient optical services to Ayala Malls Manila Bay.&#8230;",
+      "date": "2026-12-04T01:00:19+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Photo-1-JINS-Opening-OL-300x200.jpg"
     },
     {
       "title": "Mall experience redefined at SM Nuvali",
@@ -270,6 +369,24 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/ADVT_Main-Photo-271126_SM-NUVALI-JR-3-OL-300x221.jpg"
+    },
+    {
+      "title": "Building on adaptability in a changing market",
+      "link": "https://bworldonline.com/spotlight/2026/12/04/798828/building-on-adaptability-in-a-changing-market/",
+      "description": "FNG’s Yume at Riverpark designed for the long term For people touted for its resilience amid adversities, Filipinos&#8230;",
+      "date": "2026-12-03T16:04:42+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/AD_Yume-HL-OL-300x169.jpg"
+    },
+    {
+      "title": "Ayala Group brings renewable energy to everyday Filipino life",
+      "link": "https://bworldonline.com/spotlight/2026/12/04/798827/ayala-group-brings-renewable-energy-to-everyday-filipino-life/",
+      "description": "Collaboration across its businesses is helping Ayala reduce the environmental impact of the places and services Filipinos rely&#8230;",
+      "date": "2026-12-03T16:03:33+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/AD_Mapua-University-students-with-the-ACEN-RES-marker-OL-300x197.jpg"
     },
     {
       "title": "SM for MSMEs and DTI Strengthen Support for Start-up Businesses",
@@ -288,123 +405,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/Globe-x-Khan-1-OL-300x149.jpg"
-    },
-    {
-      "title": "Globe Business steps up to power McDonald’s Philippines’ nationwide cloud and network infrastructure",
-      "link": "https://bworldonline.com/spotlight/2026/12/04/798192/globe-business-steps-up-to-power-mcdonalds-philippines-nationwide-cloud-and-network-infrastructure/",
-      "description": "McDonald’s Philippines taps Globe Business to accelerate intelligent transformation Behind every McDonald’s order, whether placed at the counter,&#8230;",
-      "date": "2026-12-03T16:02:21+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Globe-McDo-OL-300x188.jpg"
-    },
-    {
-      "title": "A Expanded education program under 4Ps launched",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574463/expanded-education-program-under-4ps-launched",
-      "description": "Describing education as one of the most effective ways to uplift the lives of families, President Marcos yesterday led the launch of a program that assists cash transfer beneficiaries pursuing&nbsp;higher education and technical-vocational training.",
-      "date": "2026-12-03T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "5 weather systems bring rains to Philippines",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574467/5-weather-systems-bring-rains-philippines",
-      "description": "Five weather systems will bring rains in the country today, according to the Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
-      "date": "2026-12-03T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "LPG prices up by P1.02 per kilo",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574472/lpg-prices-p102-kilo",
-      "description": "Despite projections of a rollback, the price of liquefied petroleum gas rose by P1.02 per kilogram for December, the Department of Energy announced yesterday.",
-      "date": "2026-12-03T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Marcos: ‘Good, responsive’ 2027 national budget will be enacted",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574473/marcos-good-responsive-2027-national-budget-will-be-enacted",
-      "description": "Despite the differences between the spending bill versions of the two legislative chambers&nbsp;and&nbsp;a tight schedule&nbsp;caused by&nbsp;the impeachment trial of Vice President Sara Duterte, President Marcos is optimistic that a &ldquo;good and responsive&rdquo; national budget will be approved this year.",
-      "date": "2026-12-03T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "SC orders Senate: Answer VP’s impeach vote petition",
-      "link": "https://www.philstar.com/headlines/2026/12/04/2574474/sc-orders-senate-answer-vps-impeach-vote-petition",
-      "description": "The Supreme Court has ordered the Senate impeachment court and the House prosecution panel to comment on Vice President Sara Duterte&rsquo;s challenge to the ruling that would allow a lower number of votes to convict her.",
-      "date": "2026-12-03T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "NG debt rises to record P19.95T",
-      "link": "https://bworldonline.com/top-stories/2026/12/03/798571/ng-debt-rises-to-record-p19-95t/",
-      "description": "THE National Government’s (NG) outstanding debt rose by 1.5% month on month to a record P19.95 trillion as of end-October, the Bureau of the Treasury (BTr) said.",
-      "date": "2026-12-03T13:31:10+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2023/02/Peso-currency-300x169.jpg"
-    },
-    {
-      "title": "IMF sees Philippine growth at slowest in 17 years, excluding pandemic",
-      "link": "https://bworldonline.com/top-stories/2026/12/03/798441/imf-sees-philippine-growth-at-slowest-in-17-years-excluding-pandemic/",
-      "description": "THE PHILIPPINE economy could slump to its slowest nonpandemic growth in 17 years this year, but is expected to bounce back and expand by 5.3% in 2027, the International Monetary Fund (IMF) said.",
-      "date": "2026-12-03T13:23:27+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/building-construction-300x200.jpg"
-    },
-    {
-      "title": "Philippines’ hot money net inflows hit $130M in October",
-      "link": "https://bworldonline.com/top-stories/2026/12/03/798440/philippines-hot-money-net-inflows-hit-130m-in-october/",
-      "description": "THE PHILIPPINES saw more short-term foreign investments flow into the country in October after two straight months of net outflows, data from the Bangko Sentral ng Pilipinas (BSP) showed.",
-      "date": "2026-12-03T13:22:39+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/10/US-dollar-currency-wc-300x200.jpg"
-    },
-    {
-      "title": "US commits $126M to Philippine economic projects",
-      "link": "https://bworldonline.com/top-stories/2026/12/03/798439/us-commits-126m-to-philippine-economic-projects/",
-      "description": "The US has committed more than $126 million (P8.1 billion) to infrastructure and other economic projects in the Philippines under a five-year agreement that requires the Philippine government to provide matching funds equivalent to one-third of the US contribution.",
-      "date": "2026-12-03T13:21:25+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2023/01/US-PHL-Flags-300x180.jpg"
-    },
-    {
-      "title": "Export targets poised for possible upgrade",
-      "link": "https://bworldonline.com/economy/2026/12/03/798709/export-targets-poised-for-possible-upgrade/",
-      "description": "THE GOVERNMENT is considering raising its export targets through 2028 following the record performance of goods exports in&#8230;",
-      "date": "2026-12-03T13:18:16+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2023/10/ship-port-container-300x168.jpg"
-    },
-    {
-      "title": "PHL risks credit rating downgrade if fiscal slump lingers — GlobalSource",
-      "link": "https://bworldonline.com/economy/2026/12/03/798708/phl-risks-credit-rating-downgrade-if-fiscal-slump-lingers-globalsource/",
-      "description": "THE PHILIPPINES could face a credit rating downgrade next year with a prolonged fiscal slump, particularly if the&#8230;",
-      "date": "2026-12-03T13:18:05+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/01/diwa-guinigundo_2018-08-17_22-08-10-300x205.jpg"
-    },
-    {
-      "title": "Worst-case El Niño losses for rice, corn crop seen at P25.9 billion",
-      "link": "https://bworldonline.com/economy/2026/12/03/798707/worst-case-el-nino-losses-for-rice-corn-crop-seen-at-p25-9-billion/",
-      "description": "LOSSES to the rice and corn crops have been estimated at P25.9 billion in the worst-case El Niño scenario, the Department of Agriculture (DA) told legislators on Thursday.",
-      "date": "2026-12-03T13:17:46+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2023/02/yellow-corn-MIMAROPA-DA.GOV_.PH_-300x200.jpg"
     }
   ]
 }
