@@ -1,11 +1,29 @@
 {
-  "updated": "2026-12-04T17:43:49.845520+00:00",
+  "updated": "2026-12-05T00:39:50.099274+00:00",
   "items": [
+    {
+      "title": "Rappler correspondent recognized for excellence in HIV reporting",
+      "link": "https://www.rappler.com/about/rappler-correspondent-baguio-award-excellence-reporting-hiv/",
+      "description": "Mia Magdalena Fokno is recognized for her article, 'HIV diagnoses drop, but 128,000 Filipinos may be unaware they’re infected'",
+      "date": "2026-12-05T00:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "[Vantage Point] Del Monte buys time: Who controls the cash?",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-del-monte-buys-time-who-controls-cash/",
+      "description": "With debt reprieve, Del Monte has bought more time, yet how much freedom it retains over the money keeping the entire group alive would be difficult to navigate",
+      "date": "2026-12-05T00:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2025/07/Vantage-point-del-monte-pacific-US-collapse-July-8-2025.jpg?resize=75%2C75&crop_strategy=attention"
+    },
     {
       "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
       "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
       "description": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
-      "date": "2026-12-04T17:30:14+00:00",
+      "date": "2026-12-04T23:57:49+00:00",
       "source": "Rappler",
       "category": "news",
       "image": "https://www.youtube.com/embed/O_l-PdRzAiM"
@@ -200,24 +218,6 @@
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/TCCF-2027-OMNIBUS-POSTER-OL-240x300.jpg"
     },
     {
-      "title": "Revisiting ICC witness Philip Alston’s Davao death squad findings",
-      "link": "https://www.rappler.com/philippines/icc-witness-philip-alston-davao-death-squad-findings/",
-      "description": "Former UN special rapporteur Philip Alston, the second ICC witness, describes Davao City as a 'hotbed of extrajudicial killings' in a report following his 2007 visit to the Philippines",
-      "date": "2026-12-04T10:01:38+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/2007-02-13T120000Z_681599904_GM1DUPHGXBAA_RTRMADP_3_PHILIPPINES.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Prosecution accuses Sara Duterte of falsification over property declarations in SALN",
-      "link": "https://www.rappler.com/philippines/prosecution-accuses-sara-duterte-falsification-property-declarations-saln/",
-      "description": "The prosecution questions Duterte for declaring in her SALN an acquisition cost for properties that were gifted or passed down to her by parents",
-      "date": "2026-12-04T09:57:26+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.youtube.com/embed/DQ87_D-hvd0"
-    },
-    {
       "title": "VP Sara blames missing documents for errors in wealth disclosures",
       "link": "https://bworldonline.com/the-nation/2026/12/04/798777/vp-sara-blames-missing-documents-for-errors-in-wealth-disclosures/",
       "description": "By Francessca S. Abalos Vice-President Sara Duterte-Carpio admitted errors in her statements of assets, liabilities and net worth&#8230;",
@@ -225,6 +225,15 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/041226_VP-SARA-Witness-JR-9-300x200.jpg"
+    },
+    {
+      "title": "Government to recalibrate long-term goals after growth setbacks",
+      "link": "https://bworldonline.com/top-stories/2026/12/04/798880/government-to-recalibrate-long-term-goals-after-growth-setbacks/",
+      "description": "By Justine Irish D. Tabile The Department of Economy, Planning and Development (DEPDev) plans to complete its review&#8230;",
+      "date": "2026-12-04T09:00:36+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/12/Building-skyline-condo-wc-300x200.jpg"
     },
     {
       "title": "Schools to follow three-tier class suspension framework",
@@ -396,15 +405,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/SM-Supermalls-OL-300x235.jpg"
-    },
-    {
-      "title": "Globe, Khan Academy Philippines help Filipino students bridge learning gaps with AI+ digital tools",
-      "link": "https://bworldonline.com/spotlight/2026/12/04/798518/globe-khan-academy-philippines-help-filipino-students-bridge-learning-gaps-with-ai-digital-tools/",
-      "description": "Globe customers can access Unli Khan Academy for as low as 2 Globe Rewards points through GlobeOne Filipino&#8230;",
-      "date": "2026-12-03T16:02:41+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Globe-x-Khan-1-OL-300x149.jpg"
     }
   ]
 }
