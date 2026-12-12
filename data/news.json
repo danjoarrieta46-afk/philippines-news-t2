@@ -1,50 +1,194 @@
 {
-  "updated": "2026-12-11T11:01:32.106878+00:00",
+  "updated": "2026-12-12T04:25:23.192515+00:00",
   "items": [
     {
-      "title": "Senate’s 14-person majority needs to vote as one to convict VP Sara. Who could flip?",
-      "link": "https://www.rappler.com/newsbreak/inside-track/list-potential-swing-voters-senate-majority-sara-duterte-impeachment-trial/",
-      "description": "Numerous senators are seen as swing votes in the decade's most consequential domestic trial, one that will impact the landscape of the 2028 elections",
-      "date": "2026-12-11T11:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg?resize=75%2C75&crop=307px%2C0px%2C576px%2C576px"
-    },
-    {
-      "title": "Seafarers’ ID now valid for 10 years",
-      "link": "https://www.rappler.com/philippines/marcos-jr-extends-seafarers-identity-document-validity/",
-      "description": "President Ferdinand Marcos Jr. says the government also plans to roll out an online renewal system for the Seafarer's Identity Document",
-      "date": "2026-12-11T10:59:23+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/i.ytimg.com/vi/gmk0HQjQ9qk/hqdefault.jpg"
-    },
-    {
-      "title": "Mang Inasal at 23: Building on growth, brand strength, and Filipino flavor",
-      "link": "https://www.rappler.com/brandrap/mang-inasal-23rd-anniversary/",
-      "description": "Mang Inasal's growth spans from its IloIlo branch in 2003 to currently having 600 stores nationwide",
-      "date": "2026-12-11T10:41:57+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/Influential-Brands.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Punch the monkey dies, Japan’s Ichikawa zoo says",
-      "link": "https://www.rappler.com/people/obituary/punch-monkey-dies/",
-      "description": "The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backstory",
-      "date": "2026-12-11T10:31:44+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/02/2026-02-20T080910Z_1637384939_RC2UOJATA1ZI_RTRMADP_3_JAPAN-MONKEY-scaled.jpg?resize=75%2C75&crop=204px%2C0px%2C1831px%2C1831px"
-    },
-    {
-      "title": "The Green Report: The biggest environment stories of 2026",
-      "link": "https://www.rappler.com/environment/the-green-report-biggest-stories-2026/",
-      "description": "Catch the episode on December 12, at 5 pm",
-      "date": "2026-12-11T10:26:32+00:00",
+      "title": "How to enjoy your 13th month pay based on your love language (self-love version)",
+      "link": "https://www.rappler.com/culture-desk/enjoy-13th-month-pay-love-language/",
+      "description": "This year, you were the gift that kept on giving – so why not be (a) present for yourself this time?",
+      "date": "2026-12-12T04:01:00+00:00",
       "source": "Rappler",
       "category": "news",
       "image": ""
+    },
+    {
+      "title": "Families race to bring home Filipinos recruited in Dubai for Russia’s war",
+      "link": "https://www.rappler.com/philippines/overseas-filipinos/families-race-bring-home-filipinos-recruited-dubai-russia-war/",
+      "description": "Filipino families face heartbreak as loved ones are trafficked to Russia under false pretenses, with hopes of better pay turning into a nightmare of military training and deployment to the frontlines",
+      "date": "2026-12-12T03:30:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/filipinos-recruited-russia-war-2.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "After cancer treatment, a young girl wants to teach children in hospitals",
+      "link": "https://www.rappler.com/people/human-interest/cancer-treatment-children-education-hospitals/",
+      "description": "After completing chemotherapy, Shaina Kim Santos hopes to teach children receiving treatment in hospitals so illness does not put their education and ambitions on hold",
+      "date": "2026-12-12T03:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/Kythe-3-December-2026-scaled.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "After 14 years, Palawan’s P866-million dam is completed — with defects",
+      "link": "https://www.rappler.com/philippines/luzon/aborlan-palawan-dam-years-construction-delays/",
+      "description": "The Ibato-Iraan Small Reservoir Irrigation Project promised agricultural abundance, but delivered stalled construction, reported structural failures, and farmers still waiting to benefit from the system",
+      "date": "2026-12-12T02:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/11/marcos-inauguration-palawan-dam-july-23-2026-part-1.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Bicam: The 2027 budget’s final frontier",
+      "link": "https://www.rappler.com/philippines/video-why-bicam-important-2027-budget/",
+      "description": "As lawmakers meet on December 12 to finalize the 2027 budget, Rappler's Dwight de Leon articulates what is at stake",
+      "date": "2026-12-12T02:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "[Vantage Point] Manila’s ports need space, not another tollbooth",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-manila-congested-ports-need-space-not-another-tollbooth/",
+      "description": "In an archipelago, keeping cargo moving is as basic to growth as keeping the lights on",
+      "date": "2026-12-12T01:09:02+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-11-at-8.44.06-AM.png?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Getting lost in the gorgeousness of Apayao",
+      "link": "https://www.rappler.com/people/human-interest/apayao-limestone-formation-cave-food/",
+      "description": "Jagged limestone formations, turquoise underground waters, and a feast of indigenous flavors await travelers willing to go the distance to the northernmost province of the Cordillera",
+      "date": "2026-12-12T01:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/Apayao-2-december-2026-scaled.jpeg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "What are the possible scenarios on VP Sara Duterte's impeachment verdict day?",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576141/what-are-possible-scenarios-vp-sara-dutertes-impeachment-verdict-day",
+      "description": "The Senate is tentatively set to vote on December 17 on whether to convict or acquit Vice President Sara Duterte over allegations of unexplained wealth and irregularities in her financial declarations.",
+      "date": "2026-12-12T00:12:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "‘Doc4Dead’ Fortun receives Dutch human rights award",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576242/doc4dead-fortun-receives-dutch-human-rights-award",
+      "description": "Forensic pathologist Raquel Fortun, who earned the moniker &ldquo;Doc4Dead&rdquo; for examining the bodies of drug war victims, was awarded the Human Rights Tulip from the Dutch government on Thursday.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Duterte’s trial adjourns until January 12",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576245/dutertes-trial-adjourns-until-january-12",
+      "description": "Former president Rodrigo Duterte&rsquo;s crimes against humanity trial before the International Criminal Court (ICC) will go on a one-month break after the prosecution wrapped up the presentation of its first set of witnesses on Thursday in The Hague.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "SEC junks Piki’s fraud complaint vs ABS-CBN execs",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576247/sec-junks-pikis-fraud-complaint-vs-abs-cbn-execs",
+      "description": "The Securities and Exchange Commission (SEC) has dismissed cases of fraud and manipulation lodged by Federico &ldquo;Piki&rdquo; Lopez against his cousin and executives of ABS-CBN Corp.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Senate ready to secure impeach court, judges",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576249/senate-ready-secure-impeach-court-judges",
+      "description": "The Senate is ready to secure the impeachment court and protect the judges amid expected protests that will greet their Dec. 17 verdict, Senate President Sherwin Gatchalian said.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "President Marcos orders Visayas LGUs to boost power supply",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576251/president-marcos-orders-visayas-lgus-boost-power-supply",
+      "description": "President Marcos has directed local executives in the Visayas to speed up the completion of infrastructure projects needed to increase power supply and ensure&nbsp;more reliable electricity in the region.?",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Diesel price cut, higher gas price seen next week",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576254/diesel-price-cut-higher-gas-price-seen-next-week",
+      "description": "Motorists face another gasoline price hike next week, although a hefty diesel price rollback may offer some relief.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Pag-IBIG multi-purpose loan benefits over 3 million members",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576256/pag-ibig-multi-purpose-loan-benefits-over-3-million-members",
+      "description": "More than three million members benefited from the Pag-IBIG Fund Multi-Purpose Loan (MPL) from January to November 2026, with loan releases reaching P89.68 billion, as qualified borrowers stand to win cash prizes in upcoming raffle draws in December and February.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "DA bans pork, poultry imports from 6 countries",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576257/da-bans-pork-poultry-imports-6-countries",
+      "description": "The Department of Agriculture has banned the entry of pork and poultry products from six countries, following reports of disease outbreaks.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "SC voted 9-5; impeach trial rules exclusive domain of Senate",
+      "link": "https://www.philstar.com/headlines/2026/12/12/2576259/sc-voted-9-5-impeach-trial-rules-exclusive-domain-senate",
+      "description": "The Supreme Court (SC) has ruled that the number of votes needed to convict Vice President Sara Duterte is a &ldquo;political question&rdquo; whose resolution is exclusively vested in the Senate sitting as an impeachment court, which has the power to promulgate its own rules.&nbsp;",
+      "date": "2026-12-11T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Arrest ordered for Gardiola, daughters over malversation, graft charges | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-11-2026/",
+      "description": "Today’s headlines: Edwin Gardiola, Rodrigo Duterte, Basti Roque",
+      "date": "2026-12-11T14:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "14 under immigration lookout amid probe into Basti Roque’s death",
+      "link": "https://www.rappler.com/philippines/immigration-lookout-nico-sebastian-roque-investigation-december-11-2026/",
+      "description": "An immigration lookout bulletin order is only for monitoring purposes and does not prohibit individuals from leaving the Philippines",
+      "date": "2026-12-11T11:25:39+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Astronomers spot 2 supermassive black holes in close proximity",
+      "link": "https://www.rappler.com/science/earth-space/astronomers-spot-2-supermassive-black-holes-in-close-proximity/",
+      "description": "The two black holes are projected to be about 570 light-years apart. That is rather close for such massive objects with immense gravitational pull.",
+      "date": "2026-12-11T11:23:06+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Let the whole SM Mall of Asia Arena sing",
+      "link": "https://bworldonline.com/spotlight/2026/12/11/800409/let-the-whole-sm-mall-of-asia-arena-sing/",
+      "description": "&#8216;Disney On Ice presents Let&#8217;s Dance!&#8217; brings a special holiday sing-along for the first time at the SM&#8230;",
+      "date": "2026-12-11T10:15:02+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/COVER-OL-300x200.jpg"
     },
     {
       "title": "TESDA caravan offers over 1,200 TVET scholarships",
@@ -54,24 +198,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2023/04/construction-work-TESDA.GOV_-300x169.jpg"
-    },
-    {
-      "title": "Sandiganbayan orders arrest of Gardiola, daughters over malversation, graft charges",
-      "link": "https://www.rappler.com/philippines/sandiganbayan-orders-arrest-edwin-gardiola-daughters-malversation-graft/",
-      "description": "The warrants and hold departure orders issued by the Sandiganbayan First and Seventh divisions also cover a private contractor and several ex-officials of the DPWH-Bulacan 1st District Engineering  Office",
-      "date": "2026-12-11T09:35:05+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "FACT CHECK: Videos falsely link ICC judge’s ‘waste of time’ remark to witness testimony",
-      "link": "https://www.rappler.com/newsbreak/fact-check/video-icc-judge-waste-time-witness-rodrigo-duterte-trial/",
-      "description": "ICC Judge Joanna Korner's remark was referring to delays in submitting the preparation logs for the next witness, not to the testimony of Filipino photojournalist Raffy Lerma, contrary to what the viral videos suggest",
-      "date": "2026-12-11T09:30:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-32.jpg?resize=75%2C75&crop_strategy=attention"
     },
     {
       "title": "Plan International Pilipinas marks 65 years, seeks stronger support for girls",
@@ -117,24 +243,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/041226_VP-SARA-Witness-JR-9-300x200.jpg"
-    },
-    {
-      "title": "FACT CHECK: ICC judge Joanna Korner did not say Duterte must be released",
-      "link": "https://www.rappler.com/newsbreak/fact-check/icc-judge-joanna-korner-saying-rodrigo-duterte-released-fake/",
-      "description": "Several detector tools flagged the video as AI-generated. Rappler has previously debunked similar videos bearing the same fake quote falsely attributed to Korner.",
-      "date": "2026-12-11T08:30:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-21.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Microsoft issues emergency fix for critical flaw under active attack",
-      "link": "https://www.rappler.com/philippines/microsoft-emergency-fix-critical-flaw-december-2026/",
-      "description": "Microsoft says internet-facing and business-critical servers should be patched first",
-      "date": "2026-12-11T08:22:19+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
     },
     {
       "title": "South Korea opposition calls chief justice impeachment political retaliation",
@@ -191,15 +299,6 @@
       "image": "https://bworldonline.com/wp-content/uploads/2026/05/Senate-Impeachment-Courth-oath-philstar-300x200.jpg"
     },
     {
-      "title": "China tensions haunt Sy-Consunji’s Tampakan mining plans",
-      "link": "https://www.rappler.com/newsbreak/inside-track/china-geopolitical-tensions-sy-consunji-dominion-tampakan-mine/",
-      "description": "'China kasi, the geopolitics has been very difficult for us,' says Dominion's Frederic DyBuncio, recounting a stalled deal with a Chinese state-owned company for Tampakan",
-      "date": "2026-12-11T07:30:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg?resize=75%2C75&crop=307px%2C0px%2C576px%2C576px"
-    },
-    {
       "title": "China institute accused of spy links funds research across US, Europe",
       "link": "https://bworldonline.com/world/2026/12/11/800352/china-institute-accused-of-spy-links-funds-research-across-us-europe/",
       "description": "BRUSSELS — A Chinese institute that Britain says helps China advance its espionage capabilities has funded researchers across&#8230;",
@@ -236,15 +335,6 @@
       "image": "https://bworldonline.com/wp-content/uploads/2026/05/PH-STAR_20260507_PBBM-Trilateral-ASEAN-Summit-Family-Photo_Noel-B-Pabalate_-11-300x200.jpg"
     },
     {
-      "title": "Lazaro: DFA, DND play different roles on China",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576153/lazaro-dfa-dnd-play-different-roles-china",
-      "description": "The statement follows a DFA media release defending Lazaro&#39;s allegedly over-accommodating approach toward Beijing.",
-      "date": "2026-12-11T06:28:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
       "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
       "link": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december/",
       "description": "MANILA ELECTRIC CO. (Meralco) announced on Friday a P0.0393-per-kilowatt-hour (kWh) increase in electricity rates for December, reflecting higher&#8230;",
@@ -252,15 +342,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2022/07/electric-meter-linemen-PHILSTAR-MICHAELVARCAS-300x200.jpg"
-    },
-    {
-      "title": "CIDG seeks travel ban vs persons of interest in Basti Roque's death",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576140/cidg-seeks-travel-ban-vs-persons-interest-basti-roques-death",
-      "description": "If a court grants it, the hold departure order would prevent the people it names from leaving the Philippines while the investigation into Roque&#39;s death is ongoing.",
-      "date": "2026-12-11T06:20:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
     },
     {
       "title": "Marco Polo Plaza Cebu welcomes the holidays as Federal Land marks landmark industry wins",
@@ -299,15 +380,6 @@
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/1-Cover-OL-300x158.jpg"
     },
     {
-      "title": "Will P97.5-B in deleted DPWH projects return? Watchdog warns of bicam fight",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576130/will-p975-b-deleted-dpwh-projects-return-watchdog-warns-bicam-fight",
-      "description": "The P97.5 billion worth of DPWH projects removed by the Senate could become a major sticking point in negotiations over the proposed 2027 national budget.",
-      "date": "2026-12-11T04:21:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
       "title": "Indonesia’s parliament to appoint new vice president on Friday, official says",
       "link": "https://bworldonline.com/world/2026/12/11/800309/indonesias-parliament-to-appoint-new-vice-president-on-friday-official-says/",
       "description": "JAKARTA — Indonesia&#8217;s parliament will convene to select a new vice president on Friday, a senior legislator told&#8230;",
@@ -326,15 +398,6 @@
       "image": "https://bworldonline.com/wp-content/uploads/2025/10/Anthony-Albanese-300x200.jpg"
     },
     {
-      "title": "UP could be held liable for Basti Roque's death, says Kapunan",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576133/could-be-held-liable-basti-roques-death-says-kapunan",
-      "description": "The University of the Philippines could be held liable under the Anti-Hazing Act of 2018 over the death of an Upsilon Sigma Phi neophyte, lawyer Lorna Kapunan said on Friday, December 11.",
-      "date": "2026-12-11T03:12:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
       "title": "Northeast monsoon resurges amid Easterlies",
       "link": "https://bworldonline.com/the-nation/2026/12/11/800301/northeast-monsoon-resurges-amid-easterlies/",
       "description": "Rains are expected over the northern section of Luzon due to the resurgence of the northeast monsoon, while&#8230;",
@@ -342,69 +405,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/dost-pagasa-12-11-300x169.jpg"
-    },
-    {
-      "title": "PNB Holdings builds momentum for next phase of growth",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800067/pnb-holdings-builds-momentum-for-next-phase-of-growth/",
-      "description": "Recent years have seen PNB Holdings (PSE: LTL) diversify its portfolio of retail and flexible workspace offerings while&#8230;",
-      "date": "2026-12-11T02:05:21+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/AD_PNB-Financial-Center-Adaptive-Reuse-Event-Spaces-PNB-Holdings-OL-300x200.jpg"
-    },
-    {
-      "title": "SC: Bar examination results released on January 8",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576061/sc-bar-examination-results-released-january-8",
-      "description": "The results of this year&rsquo;s Bar examinations will be released on Jan. 8, 2027, the Supreme Court&nbsp; announced yesterday.",
-      "date": "2026-12-10T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "DOH: Watch your diet during holiday season",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576066/doh-watch-your-diet-during-holiday-season",
-      "description": "The Department of Health has urged Filipinos to use &ldquo;Pinggang Pinoy&rdquo; as a guide when preparing meals for the holiday season.",
-      "date": "2026-12-10T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "7 armed Pinoys nabbed in Sabah",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576073/7-armed-pinoys-nabbed-sabah",
-      "description": "Seven Filipinos, including two police &nbsp;officers, are being held in Malaysia after &nbsp;Malaysian authorities intercepted their &nbsp;boat carrying firearms, which acciden[1]tally entered the waters off Lahad Datu &nbsp;in Sabah on Tuesday.",
-      "date": "2026-12-10T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "DPWH, UP sign flood control deal",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576078/dpwh-sign-flood-control-deal",
-      "description": "Before the approval of infrastructure investments, flood control analyses and studies will be provided by the University of the Philippines to the Department of Public Works and Highways.",
-      "date": "2026-12-10T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "DND: Keep military out of politics",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576084/dnd-keep-military-out-politics",
-      "description": "Reiterating that the country&rsquo;s soldiers will remain non-partisan, the Department of National Defense (DND) and Armed Forces of the Philippines (AFP) have denounced anew those trying to drag the military into meddling in politics.",
-      "date": "2026-12-10T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "ERC: VAT removal ‘low-hanging fruit’ to cut power costs",
-      "link": "https://www.philstar.com/headlines/2026/12/11/2576090/erc-vat-removal-low-hanging-fruit-cut-power-costs",
-      "description": "Removing value-added tax from electricity bills is a &ldquo;low-hanging fruit&rdquo; that the Philippines can&nbsp;pick&nbsp;to quickly lower power rates, according to the Energy Regulatory Commission.",
-      "date": "2026-12-10T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
     }
   ]
 }
