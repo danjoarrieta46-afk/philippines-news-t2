@@ -1,21 +1,381 @@
 {
-  "updated": "2026-12-13T08:26:00.733459+00:00",
+  "updated": "2026-12-14T00:00:15.528875+00:00",
   "items": [
+    {
+      "title": "Lee Majors, star of TV’s ‘Six Million Dollar Man’ and ‘Fall Guy,’ dies at 87",
+      "link": "https://www.rappler.com/people/obituary/lee-majors-six-million-dollar-man-fall-guy-dies/",
+      "description": "Majors was one half of a celebrity super couple with fellow 1970s TV megastar Farrah Fawcett, star of the hit series 'Charlie's Angels'",
+      "date": "2026-12-13T23:38:14+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "'Ghosts' of Corona trial loom over Cayetanos' Sara impeach votes – analyst",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576606/ghosts-corona-trial-loom-over-cayetanos-sara-impeach-votes-analyst",
+      "description": "Both siblings voted to convict former the former chief justice over his failure to fully disclose assets in his SALN.",
+      "date": "2026-12-13T23:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Singapore wins 10th regional data science contest in Manila",
+      "link": "https://bworldonline.com/sparkup/2026/12/14/800415/singapore-wins-10th-regional-data-science-contest-in-manila/",
+      "description": "A team from the National University of Singapore (NUS) won the 10th ASEAN Data Science Explorers (ASEAN DSE)&#8230;",
+      "date": "2026-12-13T16:05:32+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/1-ASEAN-OL-300x200.jpg"
+    },
+    {
+      "title": "Summit tackles startup development in South Cotabato",
+      "link": "https://bworldonline.com/sparkup/2026/12/14/800421/summit-tackles-startup-development-in-south-cotabato/",
+      "description": "Representatives from various educational institutions, government agencies, and partner organizations gathered at the South Cotabato Gymnasium and Cultural&#8230;",
+      "date": "2026-12-13T16:04:49+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Spark_News2-CCC-new-OL-300x139.jpg"
+    },
+    {
+      "title": "UP Manila, RISE team up to bring global health innovation and clinical research to the Philippines",
+      "link": "https://bworldonline.com/sparkup/2026/12/14/800426/up-manila-rise-team-up-to-bring-global-health-innovation-and-clinical-research-to-the-philippines/",
+      "description": "The University of the Philippines Manila (UP Manila) and innovation consultancy firm RISE signed a memorandum of understanding&#8230;",
+      "date": "2026-12-13T16:03:22+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Spark_3-UP-Manila-OL-300x200.jpg"
+    },
+    {
+      "title": "Megaworld opens major access road in Northwin Global City as Bulacan’s new central business district prepares to welcome businesses, investments",
+      "link": "https://bworldonline.com/spotlight/2026/12/14/800383/megaworld-opens-major-access-road-in-northwin-global-city-as-bulacans-new-central-business-district-prepares-to-welcome-businesses-investments/",
+      "description": "Property giant Megaworld has opened a major access road inside its 85-hectare Northwin Global City in Marilao, Bulacan,&#8230;",
+      "date": "2026-12-13T16:02:41+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/NGC-OPENING01-OL-300x191.jpg"
+    },
+    {
+      "title": "Venuespring launches new AI-enabled venue booking marketplace",
+      "link": "https://bworldonline.com/sparkup/2026/12/14/800425/venuespring-launches-new-ai-enabled-venue-booking-marketplace/",
+      "description": "Northbright Technologies, Inc. has relaunched its online platform Venuespring, transitioning the service from an online venue directory into&#8230;",
+      "date": "2026-12-13T16:02:19+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Spark_4-Venuespring-OL-300x169.jpg"
+    },
+    {
+      "title": "30 biz, labor groups back DFA chief",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576668/30-biz-labor-groups-back-dfa-chief",
+      "description": "A total of 30 business, labor and civil society organizations have thrown their support for Foreign Affairs Secretary Theresa Lazaro&rsquo;s continued leadership and advancing a calibrated and pragmatic foreign policy, as it warned that geopolitical friction could bring disruptions to the economy.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "US-led group targets Southeast Asia scam hubs",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576671/us-led-group-targets-southeast-asia-scam-hubs",
+      "description": "The United States is stepping up its campaign to dismantle online scam networks operating across Southeast Asia through a contact group composed of 12 partner nations, including the Philippines.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "President Marcos: Pinoys’ hope, faith can’t be extinguished",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576673/president-marcos-pinoys-hope-faith-cant-be-extinguished",
+      "description": "Hope and faith will never be extinguished despite the trials Filipinos are facing, President Marcos said following a mass for the feast of the Virgin Mary.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Comelec to political, party-list groups: Register by December 18",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576674/comelec-political-party-list-groups-register-december-18",
+      "description": "Political parties, coalitions and party-list groups have until this Friday to file their applications for registration and other required documents ahead of the 2028 general elections, according to the Commission on Elections.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "PHLPost suspends US-bound mail, parcels",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576679/phlpost-suspends-us-bound-mail-parcels",
+      "description": "Airline restrictions have prompted the Philippine Postal Corp. (PHLPost) to suspend the receipt of mails and parcels bound for the United States during the holiday season.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "CHED gets more funds from bicam",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576680/ched-gets-more-funds-bicam",
+      "description": "The Commission on Higher Education (CHED) will receive a P6.1-billion increase in its budget next year to expand college scholarships and student financial assistance after House and Senate bicameral conference committee members approved raising the agency&rsquo;s total allocation to P40.71 billion.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Senator says 14 votes needed to convict VP",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576681/senator-says-14-votes-needed-convict-vp",
+      "description": "Two-thirds of the 20 active senator-judges or about 14 would be needed to convict Vice President Sara Duterte, Sen. Erwin Tulfo maintained yesterday, adding that the Senate impeachment court&rsquo;s verdict set on Dec. 17 is locked in, barring an &ldquo;act of God.&rdquo;",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "DBM OKs early procurement ahead of budget approval",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576682/dbm-oks-early-procurement-ahead-budget-approval",
+      "description": "State agencies may start procurement preparations for next year even before the national budget is approved, to speed up the delivery of public services,&nbsp;as long as no contract is awarded without legal funding.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Senate probe eyed on death of Upsilon neophyte",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576684/senate-probe-eyed-death-upsilon-neophyte",
+      "description": "Senate President Sherwin Gatchalian will file a resolution seeking a Senate investigation into the suspected hazing death of University of the Philippines student Nico Sebastian &ldquo;Basti&rdquo; Roque, saying the chamber will invite &ndash; and subpoena if necessary &ndash; fraternity leaders and eight people linked to the incident.",
+      "date": "2026-12-13T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "In remembering Basti Roque, loved ones speak of his brilliance, genuine care",
+      "link": "https://www.rappler.com/people/obituary/remembering-nico-sebastian-roque-alleged-hazing-victim/",
+      "description": "Described as an intelligent student and an affectionate son and brother, Nico Sebastian ‘Basti’ Roque is the latest young life lost allegedly due to hazing",
+      "date": "2026-12-13T14:25:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.youtube.com/embed/7rE4HAy6cMI"
+    },
+    {
+      "title": "BSP rate hike expected this week",
+      "link": "https://bworldonline.com/top-stories/2026/12/13/800601/bsp-rate-hike-expected-this-week/",
+      "description": "THE BANGKO SENTRAL ng Pilipinas (BSP) is likely to deliver another quarter-point rate hike amid lingering price pressures, but the move could mark the end of its tightening cycle as inflation eases and economic growth remains muted, economists said.",
+      "date": "2026-12-13T13:43:48+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/christmas-decor-1-300x200.jpg"
+    },
+    {
+      "title": "Current account deficit widens in third quarter",
+      "link": "https://bworldonline.com/top-stories/2026/12/13/800602/current-account-deficit-widens-in-third-quarter/",
+      "description": "THE PHILIPPINES posted a wider current account deficit (CAD) in the third quarter as higher global oil prices&#8230;",
+      "date": "2026-12-13T13:42:49+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/03/USA-TRUMP-TARIFFS-PHILIPPINES-300x200.jpg"
+    },
+    {
+      "title": "NG debt service bill jumps in October",
+      "link": "https://bworldonline.com/top-stories/2026/12/13/800595/ng-debt-service-bill-jumps-in-october/",
+      "description": "THE National Government’s (NG) debt service bill rose nearly fivefold in October to P320.46 billion amid a surge in amortization payments, the Bureau of the Treasury (BTr) said.",
+      "date": "2026-12-13T13:41:53+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/10/Peso-currency-300x200.jpg"
+    },
+    {
+      "title": "Assets of biggest Philippine banks rise by nearly 10%",
+      "link": "https://bworldonline.com/top-stories/2026/12/13/800598/assets-of-biggest-phl-banks-rise-by-nearly-10/",
+      "description": "THE COMBINED ASSETS of the Philippines’ biggest banks grew by nearly 10% at the end of September, even as slowing economic growth and elevated inflation tempered overall balance-sheet expansion.",
+      "date": "2026-12-13T13:40:37+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2023/02/ATM-300x200.jpg"
+    },
+    {
+      "title": "SEC cuts securities registration fees, sets P1-million cap",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800608/sec-cuts-securities-registration-fees-sets-p1-million-cap/",
+      "description": "THE Securities and Exchange Commission (SEC) is reducing securities registration statement filing fees to 0.02% of the maximum&#8230;",
+      "date": "2026-12-13T13:38:11+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2023/03/SEC-HEADQUARTERS-300x176.jpg"
+    },
+    {
+      "title": "Megawide targets end-2028 delivery of P27.8-billion school projects",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800606/megawide-targets-end-2028-delivery-of-p27-8-billion-school-projects/",
+      "description": "MEGAWIDE Construction Corp. is targeting the delivery of 2,680 classrooms to the Department of Education (DepEd) by the&#8230;",
+      "date": "2026-12-13T13:37:58+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/06/PBBM-Marcos-4-300x200.jpg"
+    },
+    {
+      "title": "PLDT unit awaits PCC nod for P1.73-billion data center deal",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800607/pldt-unit-awaits-pcc-nod-for-p1-73-billion-data-center-deal/",
+      "description": "PLDT Inc.’s proposed P1.73-billion acquisition of the A-FLOW data center venture in Laguna is awaiting regulatory approval for&#8230;",
+      "date": "2026-12-13T13:37:54+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/server-cabinets-preserving-critical-datasets-required-artificial-intelligence-1-300x200.jpg"
+    },
+    {
+      "title": "Villar assets seen complementing SM’s retail, property businesses — analysts",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800605/villar-assets-seen-complementing-sms-retail-property-businesses-analysts/",
+      "description": "THE Villar Group’s malls and landholdings could support the expansion of SM Investments Corp.’s (SMIC) retail and property businesses and provide additional rental income should the conglomerate pursue an acquisition, according to analysts.",
+      "date": "2026-12-13T13:37:49+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2024/11/Vista-Land-300x200.jpg"
+    },
+    {
+      "title": "ALI shares rise on bargain hunting",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800604/ali-shares-rise-on-bargain-hunting/",
+      "description": "SHARES of Ayala Land, Inc. (ALI) climbed last week as investors engaged in bargain hunting following a decline in the property developer’s share price, with additional support from its parent company’s share purchase program, analysts said.",
+      "date": "2026-12-13T13:37:40+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/04/Park-Central-Towers-300x168.jpg"
+    },
+    {
+      "title": "Federal Land eyes new BGC retail venture by 2029",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800603/federal-land-eyes-new-bgc-retail-venture-by-2029/",
+      "description": "FEDERAL LAND, Inc., the property arm of GT Capital Holdings, Inc., is planning another retail development similar to Mitsukoshi in Bonifacio Global City (BGC) within the next two to three years, with discussions ongoing with potential partners.",
+      "date": "2026-12-13T13:37:28+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Mitsukoshi-BGC-300x169.jpg"
+    },
+    {
+      "title": "DMCI Mining bid seen preserving Consunji group’s coal interests",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800600/dmci-mining-bid-seen-preserving-consunji-groups-coal-interests/",
+      "description": "DMCI HOLDINGS, Inc.’s pursuit of the Semirara coal operating contract through its subsidiary DMCI Mining Corp. could allow&#8230;",
+      "date": "2026-12-13T13:37:06+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/02/Semirara-300x200.jpg"
+    },
+    {
+      "title": "PAL to launch nonstop flights to Delhi, Mumbai",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800599/pal-to-launch-nonstop-flights-to-delhi-mumbai/",
+      "description": "PHILIPPINE AIRLINES (PAL) is expanding its international network with the launch of nonstop flights from Manila to Delhi&#8230;",
+      "date": "2026-12-13T13:36:41+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2021/04/PAL-Aircraft-300x200.jpg"
+    },
+    {
+      "title": "CAB lowers airline fuel surcharge to Level 11 for Dec. 16-31",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800609/cab-lowers-airline-fuel-surcharge-to-level-11-for-dec-16-31/",
+      "description": "THE Civil Aeronautics Board (CAB) has set the passenger fuel surcharge at Level 11 for the Dec. 16-31&#8230;",
+      "date": "2026-12-13T13:36:15+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2024/12/Airlines-300x200.jpg"
+    },
+    {
+      "title": "How PSEi member stocks performed — December 11, 2026",
+      "link": "https://bworldonline.com/corporate/2026/12/13/800645/how-psei-member-stocks-performed-december-11-2026/",
+      "description": "Here’s a quick glance at how PSEi stocks fared on Friday, December 11, 2026.",
+      "date": "2026-12-13T13:29:03+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/psei121126-thumb-300x169.jpg"
+    },
+    {
+      "title": "PHL gov’t spending on health expected to rise — World Bank",
+      "link": "https://bworldonline.com/economy/2026/12/13/800706/phl-govt-spending-on-health-expected-to-rise-world-bank/",
+      "description": "THE PHILIPPINES is expected to narrow its universal health coverage (UHC) financing gap by 2031 as higher government&#8230;",
+      "date": "2026-12-13T13:25:47+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2024/11/Hospital-patient-300x200.jpg"
+    },
+    {
+      "title": "Value of agriculture output could dip into negative territory in 2026 — UA&P",
+      "link": "https://bworldonline.com/economy/2026/12/13/800705/value-of-agriculture-output-could-dip-into-negative-territory-in-2026-uap/",
+      "description": "GROWTH in the value of agricultural output is projected to come in at between minus 0.5% to 0.5%&#8230;",
+      "date": "2026-12-13T13:25:30+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/04/Rice-field-farmer-300x200.jpg"
+    },
+    {
+      "title": "PHL singled out as among most vulnerable to rising freight, fertilizer costs by UNCTAD",
+      "link": "https://bworldonline.com/economy/2026/12/13/800704/phl-singled-out-as-among-most-vulnerable-to-rising-freight-fertilizer-costs-by-unctad/",
+      "description": "THE PHILIPPINES needs to reduce its vulnerability to high freight and fertilizer costs because of the knock-on effects on food prices when it imports agricultural commodities, the United Nations Conference on Trade and Development (UNCTAD) said.",
+      "date": "2026-12-13T13:25:02+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2021/09/Pesticide-farmer-300x200.jpg"
+    },
+    {
+      "title": "IPOPHL seeking to clarify USTR claim of counterfeit medicine proliferation",
+      "link": "https://bworldonline.com/economy/2026/12/13/800703/ipophl-seeking-to-clarify-ustr-claim-of-counterfeit-medicine-proliferation/",
+      "description": "THE Intellectual Property Office of the Philippines (IPOPHL) is seeking clarity on a US Trade Representative (USTR) finding&#8230;",
+      "date": "2026-12-13T13:23:56+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/10/pills-medicine-box-still-life-300x200.jpg"
+    },
+    {
+      "title": "Foreign debt hits new record in third quarter as NG steps up borrowing",
+      "link": "https://bworldonline.com/economy/2026/12/13/800701/foreign-debt-hits-new-record-in-third-quarter-as-ng-steps-up-borrowing/",
+      "description": "THE Philippine stock of external debt stock hit its highest level in the third quarter after the National Government (NG) took on more obligations and issued bonds, the Bangko Sentral ng Pilipinas (BSP) said.",
+      "date": "2026-12-13T13:23:18+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/09/US-dollar-currency-300x200.jpg"
+    },
+    {
+      "title": "Underinvestment in railways flagged by DEPDev",
+      "link": "https://bworldonline.com/economy/2026/12/13/800700/underinvestment-in-railways-flagged-by-depdev/",
+      "description": "THE Department of Economy, Planning, and Development (DEPDev) called for reforms in infrastructure planning and budgeting to address&#8230;",
+      "date": "2026-12-13T13:22:38+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/11/LRT-1-passenger-300x200.jpg"
+    },
+    {
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "description": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
+      "date": "2026-12-13T13:21:42+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.youtube.com/embed/UWkZRxs6u_c"
+    },
+    {
+      "title": "Technical officials lament flight issues as 2026 Batang Pinoy opens",
+      "link": "https://www.rappler.com/newsbreak/inside-track/technical-sports-officials-flight-issues-batang-pinoy-2026/",
+      "description": "Technical officials from different sports say they were kept in the dark until the very last minute about whether or not they would be able to make it to Bacolod for Batang Pinoy",
+      "date": "2026-12-13T13:08:21+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg?resize=75%2C75&crop=307px%2C0px%2C576px%2C576px"
+    },
+    {
+      "title": "Bacolod’s iconic blind broadcaster Joe Gabuat dies at 84",
+      "link": "https://www.rappler.com/people/obituary/bacolod-blind-broadcaster-joe-gabuat-dies/",
+      "description": "With his intelligent, fierce, and in-depth daily commentaries on his noontime radio program, Gabuat earned the moniker ‘Agong Joe Gabuat’",
+      "date": "2026-12-13T10:57:20+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "[Inside the Newsroom] When Sara Duterte faced the impeachment court",
+      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-sara-duterte-impeachment-court/",
+      "description": "The Vice President shifted from her usual blunt persona, remaining calm throughout the proceedings",
+      "date": "2026-12-13T10:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
     {
       "title": "PAWS files animal cruelty complaint against Malabon priest over Easter dove ritual",
       "link": "https://www.rappler.com/philippines/paws-animal-cruelty-complaint-malabon-priest-easter-dove-ritual/",
       "description": "For violations resulting in an animal's death, the law provides for imprisonment of one year, six months, and one day to two years, and/or a fine of up to P100,000 upon conviction",
       "date": "2026-12-13T07:42:30+00:00",
       "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "UP yet to suspend Upsilon amid Basti Roque hazing death probe",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576594/yet-suspend-upsilon-amid-basti-roque-hazing-death-probe",
-      "description": "UP official Marian Coquia-Regidor said disciplinary action requires due process.",
-      "date": "2026-12-13T07:05:00+00:00",
-      "source": "Philstar.com",
       "category": "news",
       "image": ""
     },
@@ -45,366 +405,6 @@
       "source": "Rappler",
       "category": "news",
       "image": ""
-    },
-    {
-      "title": "[Tech Thoughts] Ambiguity, contradictions as Dario Amodei made Time’s Person of the Year",
-      "link": "https://www.rappler.com/technology/features/tech-thoughts-anthropic-dario-amodei-time-person-year-2026/",
-      "description": "Is Anthropic’s Dario Amodei a prophet of AI or a hawker raising hackles to market his vision of the future?",
-      "date": "2026-12-13T06:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.youtube.com/embed/owfR2IAV-dk"
-    },
-    {
-      "title": "Why Filipinas need a lifestyle check for stronger hormonal health",
-      "link": "https://www.rappler.com/people/human-interest/filipinas-need-lifestyle-check-stronger-hormonal-health/",
-      "description": "Menopause — defined as 12 consecutive months without a period — occurs at an average age of 48 in the Philippines, slightly earlier than the global average of 51",
-      "date": "2026-12-13T05:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/Debra-Rouse-hormonal-health-scaled.jpg?resize=75%2C75&crop=408px%2C0px%2C1698px%2C1698px"
-    },
-    {
-      "title": "Suansing defends seating for budget bicam observers, adds sign language access",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576591/suansing-defends-seating-budget-bicam-observers-adds-sign-language-access",
-      "description": "Can civil society observers adequately monitor the 2027 budget negotiations from an elevated gallery?",
-      "date": "2026-12-13T04:44:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Liza Soberano welcomes anti-grooming bill, but sees room for improvement",
-      "link": "https://www.philstar.com/entertainment/2026/12/13/2576589/liza-soberano-welcomes-anti-grooming-bill-sees-room-improvement",
-      "description": "While Liza is elated, she underscored certain provisions she says needed &ldquo;further scrutiny.&rdquo;",
-      "date": "2026-12-13T04:32:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "After Senate cuts DPWH projects, House makes case at budget bicam",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576586/after-senate-cuts-dpwh-projects-house-makes-case-budget-bicam",
-      "description": "House lawmakers insist their projects are compliant as bicam talks turn to DPWH funding.",
-      "date": "2026-12-13T04:15:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Ex-Cagayan governor, 3 others charged for over P1.95-M fuel purchases",
-      "link": "https://www.philstar.com/nation/2026/12/13/2576583/ex-cagayan-governor-3-others-charged-over-p195-m-fuel-purchases",
-      "description": "The Ombudsman orders charges over P1.95 million in fuel purchases for private vehicles.",
-      "date": "2026-12-13T03:51:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Roots vs recruits: FEU stakes homegrown power in UAAP finals clash with UP",
-      "link": "https://www.rappler.com/sports/uaap/men-basketball-finals-up-fighting-maroons-feu-tamaraws-2026/",
-      "description": "Will UP’s six-season finals experience give the immediate upper hand, or will FEU’s mastery of the Maroons this season prove vital in their UAAP finals showdown?",
-      "date": "2026-12-13T03:25:43+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "[Two Pronged] My daughter wants to divorce her husband, and I can’t understand why",
-      "link": "https://www.rappler.com/people/human-interest/two-pronged-daughter-divorce-husband/",
-      "description": "Our letter sender can't grasp why her daughter wants to divorce her husband after 16 years of marriage, when she says he is 'a good man and a good father'",
-      "date": "2026-12-13T03:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "On Our Lady of Guadalupe's feast, Tagle urges faithful to bring joy to marginalized",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576579/our-lady-guadalupes-feast-tagle-urges-faithful-bring-joy-marginalized",
-      "description": "Cardinal Luis Antonio Tagle urged Catholics to move beyond personal happiness and become bearers of God&#39;s joy, especially to the poor and those in need.",
-      "date": "2026-12-13T02:18:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Biggest winners, losers in 2027 budget bicam",
-      "link": "https://www.rappler.com/philippines/winners-losers-budget-bicam-2027/",
-      "description": "Rappler lists the agencies that either benefited from or were hurt the most by the bicam’s decision",
-      "date": "2026-12-13T02:15:37+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Palawan dam delays leave Aborlan farmers struggling to recover",
-      "link": "https://www.rappler.com/philippines/luzon/palawan-dam-delays-leave-aborlan-farmers-struggling-recover/",
-      "description": "Delays and defects in Palawan’s Ibato-Iraan dam disrupted planting, leaving some farmers lacking the capital to resume farming even after irrigation reached their fields",
-      "date": "2026-12-13T02:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/11/palawan-dam-reservoir-part-2.png?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "DOST unveils 3D-printed house",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576525/dost-unveils-3d-printed-house",
-      "description": "Government housing may soon be constructed with the help of a 3D printer.",
-      "date": "2026-12-12T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Marcos, FL attend Guadalupe thanksgiving mass",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576528/marcos-fl-attend-guadalupe-thanksgiving-mass",
-      "description": "President Marcos and First Lady Liza Marcos attended a thanksgiving mass at the Quirino Grandstand in Manila yesterday, marking the closing of the Philippine Pilgrimage of Our Lady of Guadalupe.",
-      "date": "2026-12-12T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Extension of LPG tax holiday possible",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576529/extension-lpg-tax-holiday-possible",
-      "description": "The excise tax on liquefied petroleum gas&nbsp;may remain suspended as the price of Dubai crude stays above the $80-per-barrel threshold.",
-      "date": "2026-12-12T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Senate issues show cause order vs Malou Tiquia",
-      "link": "https://www.philstar.com/headlines/2026/12/13/2576530/senate-issues-show-cause-order-vs-malou-tiquia",
-      "description": "Political analyst Malou Tiquia is in hot water for saying P3 billion changed hands ahead of the Dec. 17 verdict on Vice President Sara Duterte&rsquo;s trial, with the impeachment court issuing a show cause against her, and Sen. Panfilo Lacson pushing for a Senate inquiry on her &ldquo;baseless&rdquo; allegation.",
-      "date": "2026-12-12T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Let the whole SM Mall of Asia Arena sing",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800409/let-the-whole-sm-mall-of-asia-arena-sing/",
-      "description": "&#8216;Disney On Ice presents Let&#8217;s Dance!&#8217; brings a special holiday sing-along for the first time at the SM&#8230;",
-      "date": "2026-12-11T10:15:02+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/COVER-OL-300x200.jpg"
-    },
-    {
-      "title": "TESDA caravan offers over 1,200 TVET scholarships",
-      "link": "https://bworldonline.com/labor-and-management/2026/12/11/800407/tesda-caravan-offers-over-1200-tvet-scholarships/",
-      "description": "The Technical Education and Skills Development Authority (TESDA) said on Friday that 1,212 scholarship opportunities for technical-vocational education&#8230;",
-      "date": "2026-12-11T10:01:22+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2023/04/construction-work-TESDA.GOV_-300x169.jpg"
-    },
-    {
-      "title": "Plan International Pilipinas marks 65 years, seeks stronger support for girls",
-      "link": "https://bworldonline.com/the-nation/2026/12/11/800395/plan-international-pilipinas-marks-65-years-seeks-stronger-support-for-girls/",
-      "description": "Plan International Pilipinas is calling on women leaders, government agencies and private businesses to strengthen investments in girls’&#8230;",
-      "date": "2026-12-11T09:14:05+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Plan-International-Pilipinas-300x200.png"
-    },
-    {
-      "title": "Students, teachers to undergo first aid training for emergencies",
-      "link": "https://bworldonline.com/the-nation/2026/12/11/800393/students-teachers-to-undergo-first-aid-training-for-emergencies/",
-      "description": "Public school students and teachers will undergo first aid training and practice lockdown procedures to strengthen campus preparedness&#8230;",
-      "date": "2026-12-11T09:04:17+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2021/09/red-cross-responsders-@PHILREDCROSS-TWITTER-ACCOUNT-300x225.jpg"
-    },
-    {
-      "title": "PH’s Christmas capital sparkles with hundreds of ‘parols’ paraded in Megaworld’s Capital Town",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800392/phs-christmas-capital-sparkles-with-hundreds-of-parols-paraded-in-megaworlds-capital-town/",
-      "description": "Shining a brighter spotlight on Pampanga’s rich Christmas heritage, property giant Megaworld lights up its 35.6-hectare Capital Town&#8230;",
-      "date": "2026-12-11T09:00:44+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/BANNER-OL-300x200.jpg"
-    },
-    {
-      "title": "PHL logs 166 cases of heat-related illnesses; climate-sensitive infectious diseases fall",
-      "link": "https://bworldonline.com/the-nation/2026/12/11/800390/phl-logs-166-cases-of-heat-related-illnesses-climate-sensitive-infectious-diseases-fall/",
-      "description": "The Philippines’ total cases of heat-related illness (HRI) reached 166 as of December, while total cases of monitored&#8230;",
-      "date": "2026-12-11T08:56:49+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2024/04/Heat1-300x200.jpg"
-    },
-    {
-      "title": "Filipinos remain unconvinced by VP Sara Duterte testimony — Momentum Research",
-      "link": "https://bworldonline.com/the-nation/2026/12/11/800386/filipinos-remain-unconvinced-by-vp-sara-duterte-testimony-momentum-research/",
-      "description": "More Filipinos believe Vice-President Sara Duterte is guilty than innocent of the unexplained wealth allegations against her, with&#8230;",
-      "date": "2026-12-11T08:51:06+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/041226_VP-SARA-Witness-JR-9-300x200.jpg"
-    },
-    {
-      "title": "South Korea opposition calls chief justice impeachment political retaliation",
-      "link": "https://bworldonline.com/world/2026/12/11/800364/south-korea-opposition-calls-chief-justice-impeachment-political-retaliation/",
-      "description": "SEOUL — South Korea&#8217;s main opposition party urged the Constitutional Court on Friday to swiftly dismiss impeachment proceedings&#8230;",
-      "date": "2026-12-11T08:15:24+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2024/12/SOUTHKOREA-POLITICS-MARTIAL-LAW-300x200.jpg"
-    },
-    {
-      "title": "Two decades of financial excellence: ING-FINEX CFO of the Year Award marks 20th year",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800370/two-decades-of-financial-excellence-ing-finex-cfo-of-the-year-award-marks-20th-year-2/",
-      "description": "The 2026 awarding ceremony happens on Nov. 25 Global bank ING and the Financial Executives Institute of the&#8230;",
-      "date": "2026-12-11T08:00:10+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/The-prestigious-ING-FINEX-CFO-of-the-Year-Award-trophy-by-Ramon-Orlina-OL-240x300.jpg"
-    },
-    {
-      "title": "Europeans split on Tesla’s self-driving tech as EU vote nears",
-      "link": "https://bworldonline.com/technology/2026/12/11/800361/europeans-split-on-teslas-self-driving-tech-as-eu-vote-nears/",
-      "description": "SAN FRANCISCO — Europeans are divided over Tesla&#8217;s self-driving software, according to a new survey, as EU countries&#8230;",
-      "date": "2026-12-11T07:56:51+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/01/tesla-vehicle-300x170.jpg"
-    },
-    {
-      "title": "Groups demand open bicam, urge Congress to reject questionable budget insertions",
-      "link": "https://bworldonline.com/the-nation/2026/12/11/800358/groups-demand-open-bicam-urge-congress-to-reject-questionable-budget-insertions/",
-      "description": "Civil society groups on Friday urged Congress to open the bicameral conference committee deliberations on the proposed P7.2-trillion&#8230;",
-      "date": "2026-12-11T07:53:35+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2022/07/BBM-Marcos-congress-300x193.jpg"
-    },
-    {
-      "title": "Love Knows No Season: World of Love unveils its December wedding installation at Newport Mall",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800371/love-knows-no-season-world-of-love-unveils-its-december-wedding-installation-at-newport-mall/",
-      "description": "Newport World Resorts and Let’s Celebrate! introduce the second chapter of their four-month wedding concept gallery, bringing fresh&#8230;",
-      "date": "2026-12-11T07:45:13+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/PHOTO-1-OL-1-300x182.jpg"
-    },
-    {
-      "title": "Senate ratings dip anew in October, says WR Numero poll",
-      "link": "https://bworldonline.com/the-nation/2026/12/11/800354/senate-ratings-dip-anew-in-october-says-wr-numero-poll/",
-      "description": "The satisfaction rating of the Senate further declined in October, with more than half of Filipinos expressing dissatisfaction&#8230;",
-      "date": "2026-12-11T07:39:35+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/05/Senate-Impeachment-Courth-oath-philstar-300x200.jpg"
-    },
-    {
-      "title": "China institute accused of spy links funds research across US, Europe",
-      "link": "https://bworldonline.com/world/2026/12/11/800352/china-institute-accused-of-spy-links-funds-research-across-us-europe/",
-      "description": "BRUSSELS — A Chinese institute that Britain says helps China advance its espionage capabilities has funded researchers across&#8230;",
-      "date": "2026-12-11T07:18:30+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2025/03/blueeyed-cyborg-woman-watches-futuristic-computer-data-generated-by-AI-300x200.jpg"
-    },
-    {
-      "title": "Fuji-Haya Electric triumphs at IIEE 2026, showcasing smart and future-ready power systems",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800366/fuji-haya-electric-triumphs-at-iiee-2026-showcasing-smart-and-future-ready-power-systems/",
-      "description": "Fuji-Haya Electric Corporation of the Philippines marked another milestone with its successful participation in the 51st IIEE Annual&#8230;",
-      "date": "2026-12-11T07:00:39+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/FH-188-OL-300x222.jpg"
-    },
-    {
-      "title": "‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win",
-      "link": "https://bworldonline.com/arts-and-leisure/2026/12/11/800350/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win/",
-      "description": "LOS ANGELES — &#8220;Grand Theft Auto VI&#8221; won Game of the Year on Thursday at The Game Awards&#8230;",
-      "date": "2026-12-11T06:55:49+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/11/GTA-6-300x169.jpg"
-    },
-    {
-      "title": "Thai PM Anutin, 17 ministers win parliamentary confidence vote",
-      "link": "https://bworldonline.com/world/2026/12/11/800348/thai-pm-anutin-17-ministers-win-parliamentary-confidence-vote/",
-      "description": "BANGKOK — Thai Prime Minister Anutin Charnvirakul and 17 of his ministers resoundingly won a no-confidence vote in&#8230;",
-      "date": "2026-12-11T06:48:07+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/05/PH-STAR_20260507_PBBM-Trilateral-ASEAN-Summit-Family-Photo_Noel-B-Pabalate_-11-300x200.jpg"
-    },
-    {
-      "title": "Meralco power rates to rise by nearly 4 centavos per kWh in December",
-      "link": "https://bworldonline.com/top-stories/2026/12/11/800339/meralco-power-rates-to-rise-by-nearly-4-centavos-per-kwh-in-december/",
-      "description": "MANILA ELECTRIC CO. (Meralco) announced on Friday a P0.0393-per-kilowatt-hour (kWh) increase in electricity rates for December, reflecting higher&#8230;",
-      "date": "2026-12-11T06:27:17+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2022/07/electric-meter-linemen-PHILSTAR-MICHAELVARCAS-300x200.jpg"
-    },
-    {
-      "title": "Marco Polo Plaza Cebu welcomes the holidays as Federal Land marks landmark industry wins",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800338/marco-polo-plaza-cebu-welcomes-the-holidays-as-federal-land-marks-landmark-industry-wins/",
-      "description": "The iconic Cebu hotel kicks off the festive season, while Federal Land, Inc. celebrates its &#8216;Developer of the&#8230;",
-      "date": "2026-12-11T06:15:13+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/PHOTO-1-OL-300x200.jpg"
-    },
-    {
-      "title": "Vista Land on brink of default spotlights $2.4-billion debt",
-      "link": "https://bworldonline.com/bloomberg/2026/12/11/800333/vista-land-on-brink-of-default-spotlights-2-4-billion-debt/",
-      "description": "By Ditas B Lopez, Bloomberg Distressed Philippine developer Vista Land &#38; Lifescapes Inc. faces the risk of a&#8230;",
-      "date": "2026-12-11T05:56:50+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/478488716-300x200.jpg"
-    },
-    {
-      "title": "BanKo extends system maintenance until Dec. 14",
-      "link": "https://bworldonline.com/banking-finance/2026/12/11/800316/banko-extends-system-maintenance-until-dec-14/",
-      "description": "BANK of the Philippine Islands (BPI) subsidiary BPI Direct BanKo, Inc., A Savings Bank (BanKo) has extended its&#8230;",
-      "date": "2026-12-11T05:16:59+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/BanKo-300x200.jpg"
-    },
-    {
-      "title": "From breakfast to dinner: Enjoy garden-side dining at SM Nuvali",
-      "link": "https://bworldonline.com/spotlight/2026/12/11/800315/from-breakfast-to-dinner-enjoy-garden-side-dining-at-sm-nuvali/",
-      "description": "At SM Nuvali, a good day in the South is punctuated by dining experiences that feed all the&#8230;",
-      "date": "2026-12-11T05:00:08+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/1-Cover-OL-300x158.jpg"
-    },
-    {
-      "title": "Indonesia’s parliament to appoint new vice president on Friday, official says",
-      "link": "https://bworldonline.com/world/2026/12/11/800309/indonesias-parliament-to-appoint-new-vice-president-on-friday-official-says/",
-      "description": "JAKARTA — Indonesia&#8217;s parliament will convene to select a new vice president on Friday, a senior legislator told&#8230;",
-      "date": "2026-12-11T03:33:12+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/11/subianto-300x200.jpg"
-    },
-    {
-      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-      "link": "https://bworldonline.com/technology/2026/12/11/800305/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy/",
-      "description": "SYDNEY — Prime Minister Anthony Albanese said on Friday he will meet leaders of major AI firms to&#8230;",
-      "date": "2026-12-11T03:28:15+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2025/10/Anthony-Albanese-300x200.jpg"
-    },
-    {
-      "title": "Northeast monsoon resurges amid Easterlies",
-      "link": "https://bworldonline.com/the-nation/2026/12/11/800301/northeast-monsoon-resurges-amid-easterlies/",
-      "description": "Rains are expected over the northern section of Luzon due to the resurgence of the northeast monsoon, while&#8230;",
-      "date": "2026-12-11T03:06:03+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/dost-pagasa-12-11-300x169.jpg"
     }
   ]
 }
