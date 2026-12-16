@@ -1,410 +1,410 @@
 {
-  "updated": "2026-12-16T05:36:29.888220+00:00",
+  "updated": "2026-12-16T16:44:42.473036+00:00",
   "items": [
     {
-      "title": "PhilSA detects elevated SO2 levels over four areas after Kanlaon eruption",
-      "link": "https://bworldonline.com/the-nation/2026/12/16/801531/philsa-detects-elevated-so2-levels-over-four-areas-after-kanlaon-eruption/",
-      "description": "Elevated levels of sulfur dioxide (SO2) in the atmosphere were detected over three areas in the Visayas and&#8230;",
-      "date": "2026-12-16T05:32:54+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Kanlaon-300x220.jpg"
+      "title": "Marcos Jr. cites 22 overseas Pinoys, groups",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577327/marcos-jr-cites-22-overseas-pinoys-groups",
+      "description": "President Marcos recognized 22 overseas Filipinos, organizations and foreign partners yesterday for their achievements in their respective fields and contributions to Filipino communities and national development.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "SC blocks law firm’s fee from $100 million in Marcopper case",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577329/sc-blocks-law-firms-fee-100-million-marcopper-case",
+      "description": "A law firm handling an environmental case was blocked from collecting a portion of the $100-million settlement as attorney&rsquo;s fees from the provincial government of Marinduque.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "ICC OKs 2 witnesses’ recorded testimony vs Duterte",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577330/icc-oks-2-witnesses-recorded-testimony-vs-duterte",
+      "description": "Trial judges of the International Criminal Court have allowed the introduction of the prior recorded testimonies of two witnesses who will be presented against former president Rodrigo Duterte.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "2 lawmakers allege House ‘bribery’ to impeach Sara",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577337/2-lawmakers-allege-house-bribery-impeach-sara",
+      "description": "Two lawmakers have revealed that they received what may be construed as bribery when the House of Representatives voted to impeach Vice President Sara Duterte last May.&nbsp;\n\n&nbsp;",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Imee: 2027 national budget a ‘political war chest’",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577343/imee-2027-national-budget-political-war-chest",
+      "description": "Lawmakers have turned the P7.2-trillion 2027 national budget into a &ldquo;political war chest&rdquo; to reward political allies ahead of future elections, Sen. Imee Marcos said yesterday as she declared her intention to vote against its ratification.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Political divisions must not lead to hatred – Advincula",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577345/political-divisions-must-not-lead-hatred-advincula",
+      "description": "&nbsp;Manila Archbishop Jose Cardinal Advincula yesterday expressed hope that political divisions would not lead to hatred among Filipinos, urging the faithful to stand by the truth and reject corruption.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "65.8% favor VP Sara’s conviction – poll",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577346/658-favor-vp-saras-conviction-poll",
+      "description": "As the Senate impeachment court renders its judgment today, nearly two in three respondents favor the conviction of Vice President Sara Duterte, while an even larger majority say they will respect the verdict &ndash; whether it&rsquo;s conviction or acquittal.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Each senator to get security convoy for today’s verdict",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577348/each-senator-get-security-convoy-todays-verdict",
+      "description": "Tighter security measures are in place in Metro Manila today in anticipation of mass gatherings that may escalate into public unrest as the Senate impeachment court is set to issue its verdict on Vice President Sara Duterte.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Is permanent DQ automatic with conviction? Senators to decide",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577350/permanent-dq-automatic-conviction-senators-decide",
+      "description": "The Senate impeachment court will decide whether removal from office and perpetual disqualification from holding public office will be voted on jointly or separately in the event that Vice President Sara Duterte is convicted today, Sen. Raffy Tulfo said.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "CHR implements suspension order on chair, 3 others",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577351/chr-implements-suspension-order-chair-3-others",
+      "description": "The Office of the Ombudsman has ordered the six-month preventive suspension of Commission on Human Rights (CHR) chairperson Richard Palpal-Latoc and three other officials over alleged irregularities in the reimbursement of expenses for a fully funded official foreign trip.",
+      "date": "2026-12-16T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
     },
     {
       "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
       "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
       "description": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
-      "date": "2026-12-16T05:24:41+00:00",
+      "date": "2026-12-16T15:15:57+00:00",
       "source": "Rappler",
       "category": "news",
-      "image": "https://www.youtube.com/embed/UWkZRxs6u_c"
+      "image": "https://www.youtube.com/embed/HBl5v3aJ2ZI"
     },
     {
-      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
-      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
-      "description": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
-      "date": "2026-12-16T05:20:45+00:00",
+      "title": "FACT CHECK: Supreme Court did not dismiss Sara Duterte’s impeachment trial",
+      "link": "https://www.rappler.com/newsbreak/fact-check/supreme-court-not-dismiss-sara-duterte-impeachment-trial/",
+      "description": "The Senate has set the verdict vote for December 17",
+      "date": "2026-12-16T14:39:40+00:00",
       "source": "Rappler",
       "category": "news",
-      "image": "https://www.youtube.com/embed/6jAcxLw8KKU"
+      "image": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-23.jpg?resize=75%2C75&crop_strategy=attention"
     },
     {
-      "title": "LIVE Coverage: Sara Duterte impeachment trial holds closing arguments, Dec. 16",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577228/live-coverage-sara-duterte-impeachment-trial-holds-closing-arguments-dec-16",
-      "description": "The Senate impeachment court resumes Vice President Sara Duterte&rsquo;s impeachment trial on Wednesday, December 16, with the prosecution and defense panels set to deliver their closing arguments ahead of the verdict.",
-      "date": "2026-12-16T05:02:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Sara Duterte challenges SC ruling on impeachment conviction threshold",
-      "link": "https://www.rappler.com/philippines/sara-duterte-challenges-sc-ruling-impeachment-conviction-threshold/",
-      "description": "The Vice President and two senators renew their call for a status quo ante order and/or temporary restraining order against the Senate impeachment court’s voting threshold ruling",
-      "date": "2026-12-16T04:49:19+00:00",
+      "title": "Prosecution: Sara Duterte’s explanations in impeachment trial ‘ampaw’ | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-16-2026/",
+      "description": "Today’s headlines: Sara Duterte impeachment, dead sea turtles",
+      "date": "2026-12-16T14:00:00+00:00",
       "source": "Rappler",
       "category": "news",
       "image": ""
     },
     {
-      "title": "[DECODED] Pro-Duterte FB accounts falsely claim witnesses can only testify in English in ICC",
-      "link": "https://www.rappler.com/philippines/decoded-pro-duterte-fb-accounts-falsely-claim-witnesses-testify-english-icc/",
-      "description": "In truth, victims may testify  in the language they are most comfortable with",
-      "date": "2026-12-16T04:33:38+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/decoder-inline-01.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Venezuela frees more than 200 prisoners after pardon, rights group says",
-      "link": "https://bworldonline.com/world/2026/12/16/801529/venezuela-frees-more-than-200-prisoners-after-pardon-rights-group-says/",
-      "description": "CARACAS — More than 200 prisoners have been released in Venezuela since acting President Delcy Rodriguez announced a&#8230;",
-      "date": "2026-12-16T04:22:15+00:00",
+      "title": "Property lending may pick up in ’27",
+      "link": "https://bworldonline.com/top-stories/2026/12/16/801669/property-lending-may-pick-up-in-27/",
+      "description": "REAL ESTATE lending in the Philippines is expected to gradually recover next year, with banks likely to favor industrial and logistics developments, as well as affordable housing projects, amid elevated borrowing costs and persistent oversupply, analysts said.",
+      "date": "2026-12-16T13:48:17+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/09/Delcy-Rodriguez-UN-ASSEMBLY-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/condo-building-300x200.jpg"
     },
     {
-      "title": "Half-century hump: How JRU rose as NCAA kings after 54-year title drought",
-      "link": "https://www.rappler.com/people/athletes/jru-heavy-bombers-ncaa-men-basketball-champion-2026/",
-      "description": "From Philip Cezar and Jimmy Santos to Lawrence Mangubat, Chris Hubilla, and Sean Salvador, JRU finally adds its first NCAA men’s basketball title since 1972 by dethroning mighty San Beda",
-      "date": "2026-12-16T03:45:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
+      "title": "Bank assets hit new high at end-October",
+      "link": "https://bworldonline.com/top-stories/2026/12/16/801668/bank-assets-hit-new-high-at-end-october/",
+      "description": "ASSETS HELD in the Philippine banking system soared to a fresh high as of end-October as the industry sustained strong loan growth, data from the Bangko Sentral ng Pilipinas (BSP) showed.",
+      "date": "2026-12-16T13:48:09+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/05/peso-currency-philstar-300x189.jpg"
+    },
+    {
+      "title": "El Niño to keep spot power prices above P10/kWh",
+      "link": "https://bworldonline.com/top-stories/2026/12/16/801667/el-nino-to-keep-spot-power-prices-above-p10-kwh/",
+      "description": "ELECTRICITY PRICES in the spot market could stay above P10 per kilowatt-hour (kWh) in the Visayas and Mindanao&#8230;",
+      "date": "2026-12-16T13:48:03+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/lineman-300x200.jpg"
     },
     {
       "title": "Holiday spirit proving no match for stagflation in Philippines",
       "link": "https://bworldonline.com/bloomberg/2026/12/16/801524/holiday-spirit-proving-no-match-for-stagflation-in-philippines/",
-      "description": "Stagflation has put a damper on holiday cheer in the Philippines, with punishing price hikes and a bleak economic outlook forcing Filipinos to scrimp on everything from gifts to their Christmas dinners.",
-      "date": "2026-12-16T03:43:01+00:00",
+      "description": "STAGFLATION has put a damper on holiday cheer in the Philippines, with punishing price hikes and a bleak economic outlook forcing Filipinos to scrimp on everything from gifts to their Christmas dinners.",
+      "date": "2026-12-16T13:47:01+00:00",
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/Christmas-300x200.jpg"
     },
     {
-      "title": "Romblon mass sea turtle deaths are ‘a national crisis.’ What’s being done?",
-      "link": "https://www.rappler.com/environment/romblon-mass-sea-turtle-deaths-national-crisis/",
-      "description": "There is no answer yet as to the cause of death of more than a hundred marine turtles",
-      "date": "2026-12-16T03:37:53+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/dead-sea-turtle-denr-mimaropa-romblon-december-14-2026.jpeg?resize=75%2C75&crop=272px%2C0px%2C789px%2C789px"
-    },
-    {
-      "title": "Nvidia CEO Huang acknowledged more affair with foreigners, sources say",
-      "link": "https://bworldonline.com/world/2026/12/16/801521/nvidia-ceo-huang-acknowledged-more-affair-with-foreigners-sources-say/",
-      "description": "NVIDIA CEO Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last&#8230;",
-      "date": "2026-12-16T03:34:36+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/11/ALICE-HUANG-300x211.jpg"
-    },
-    {
-      "title": "Inside the courtroom: Things you didn’t see on screen during Duterte’s ICC trial",
-      "link": "https://www.rappler.com/newsbreak/inside-track/inside-courtroom-things-did-not-see-screen-rodrigo-duterte-icc-trial/",
-      "description": "Here's a peek into the things that happened — mostly off camera — during the early days of Duterte's trial at the ICC",
-      "date": "2026-12-16T03:27:51+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.youtube.com/embed/YRGbDYSblWs"
-    },
-    {
-      "title": "Villar family’s Vista Land settles overdue P3.17-billion bond at 11th hour",
-      "link": "https://www.rappler.com/business/villar-family-vista-land-settles-overdue-bond/",
-      "description": "Vista Land manages to settle its overdue bonds on the last day of its grace period, but even bigger debt obligations loom",
-      "date": "2026-12-16T03:21:11+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/01/CRIMINAL-COMPLAINTS-VS-VILLAR-LAND-JAN-31-2026.jpg?resize=75%2C75&crop=478px%2C0px%2C1080px%2C1080px"
-    },
-    {
-      "title": "Pope Leo urges global action to avert AI warfare spiral",
-      "link": "https://bworldonline.com/technology/2026/12/16/801506/pope-leo-urges-global-action-to-avert-ai-warfare-spiral/",
-      "description": "VATICAN CITY — Pope Leo decried the use of AI-assisted automatic targeting systems in warfare, saying they could&#8230;",
-      "date": "2026-12-16T03:20:31+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/10/pople-leo-after-surgery-300x200.jpg"
-    },
-    {
-      "title": "Hot, humid weather to prevail over PHL amid easterlies",
-      "link": "https://bworldonline.com/the-nation/2026/12/16/801505/hot-humid-weather-to-prevail-over-phl-amid-easterlies/",
-      "description": "Hot and humid weather conditions are expected across large parts of the country due to the easterlies, while&#8230;",
-      "date": "2026-12-16T02:24:02+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/DOST-PAGASA-121626-300x169.jpg"
-    },
-    {
-      "title": "DITO misses P7.6-billion loan interest payment, breaches debt limit",
-      "link": "https://www.rappler.com/business/dito-telecommunity-failed-interest-payment-loan-debt-limit/",
-      "description": "Drowning in debt and already past its agreed debt-to-equity limit, DITO now finds itself unable to pay P7.6 billion in interest on loans it took out partly to settle earlier borrowings",
-      "date": "2026-12-16T02:16:17+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/Donald-Lim-Cecily-Nerisse-Ramirez-dela-Cruz-DITO-December-1-2026.jpg?resize=75%2C75&crop=277px%2C0px%2C720px%2C720px"
-    },
-    {
-      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-      "link": "https://www.rappler.com/technology/nvidia-ceo-jensen-huang-affairs-foreigners/",
-      "description": "The latest report comes after Huang confirmed an extramarital affair with a woman whom some US officials have accused of having links to Chinese intelligence",
-      "date": "2026-12-16T02:08:27+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Beyond disaster relief: How businesses can invest in community resilience",
-      "link": "https://bworldonline.com/spotlight/2026/12/16/801268/beyond-disaster-relief-how-businesses-can-invest-in-community-resilience/",
-      "description": "When disasters strike, livelihoods are disrupted, businesses face operational challenges, and local economies bear the cost of recovery.&#8230;",
-      "date": "2026-12-16T01:00:16+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/ASSIST-1-OL-300x200.jpg"
-    },
-    {
-      "title": "Banking apps, GCash hit by disruptions on last payday before Christmas",
-      "link": "https://www.philstar.com/business/2026/12/16/2577214/banking-apps-gcash-hit-disruptions-last-payday-christmas",
-      "description": "Several banks said their apps or online transfers were down or working only intermittently on the day Filipino employees were expecting to receive their pay.",
-      "date": "2026-12-16T01:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Australia probes criminal links to cyberattacks, Albanese urges AI safeguards",
-      "link": "https://bworldonline.com/technology/2026/12/16/801496/australia-probes-criminal-links-to-cyberattacks-albanese-urges-ai-safeguards/",
-      "description": "SYDNEY — Australia is investigating whether criminal groups were behind a series of recent cyberattacks targeting major companies,&#8230;",
-      "date": "2026-12-16T00:32:15+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2025/10/Anthony-Albanese-300x200.jpg"
-    },
-    {
-      "title": "Zelenskiy says he is ready to step down if Russia stops the war",
-      "link": "https://bworldonline.com/world/2026/12/16/801494/zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war/",
-      "description": "KYIV — Ukrainian President Volodymyr Zelenskiy said on Tuesday he would be willing to step down and not&#8230;",
-      "date": "2026-12-16T00:30:25+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2024/06/UKRAINE-CRISIS-ZELENSKIY-SINGAPORE-300x200.jpg"
-    },
-    {
-      "title": "Iraq PM escalates crackdown on powerful Iran-backed militia",
-      "link": "https://bworldonline.com/world/2026/12/16/801492/iraq-pm-escalates-crackdown-on-powerful-iran-backed-militia/",
-      "description": "PRIME Minister Ali al-Zaidi has ordered the disbandment of three brigades affiliated with Iran&#8217;s most powerful militia ally&#8230;",
-      "date": "2026-12-16T00:28:44+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2024/04/Iraqi-Marsh-Arab-300x200.jpg"
-    },
-    {
-      "title": "World leaders chart own course, expose rifts with Trump at G20",
-      "link": "https://bworldonline.com/world/2026/12/16/801490/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20/",
-      "description": "DORAL, Florida — World leaders took steps to chart their own course at US President Donald Trump&#8217;s G20&#8230;",
-      "date": "2026-12-16T00:26:53+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/11/xi-trump-300x200.jpg"
-    },
-    {
-      "title": "Philippines seeks talks with Russia over Filipinos recruited to fight in Ukraine",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577208/philippines-seeks-talks-russia-over-filipinos-recruited-fight-ukraine",
-      "description": "The Philippines is seeking the return of Filipinos recruited to serve in the Russian military, with a Philippine envoy set to meet Russia&#39;s defense minister in Moscow to discuss their repatriation, Foreign Affairs Secretary Theresa Lazaro said.",
-      "date": "2026-12-16T00:14:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "ING, FINEX name AEV executive CFO of the Year",
-      "link": "https://bworldonline.com/special-features/2026/12/16/801500/ing-finex-name-aev-executive-cfo-of-the-year/",
-      "description": "Annual award celebrates two decades of outstanding financial leadership in the Philippines The Financial Executives Institute of the&#8230;",
-      "date": "2026-12-15T16:02:58+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/SF_1-ING-FINEX-2-OL-200x300.jpg"
-    },
-    {
-      "title": "A lasting landmark of faith in Riverpark, General Trias, Cavite",
-      "link": "https://bworldonline.com/spotlight/2026/12/16/800771/a-lasting-landmark-of-faith-in-riverpark/",
-      "description": "Following a six-month pilgrimage across 120 churches in the Philippines, the nationwide devotion to Our Lady of Guadalupe&#8230;",
-      "date": "2026-12-15T16:02:20+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/A-Lasting-Landmark-of-Faith-in-Riverpark_vf-6-OL-300x150.jpg"
-    },
-    {
-      "title": "Napoles, 8 others convicted over Malampaya",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577154/napoles-8-others-convicted-over-malampaya",
-      "description": "The Sandiganbayan convicted yesterday businesswoman Janet Lim Napoles, four of her employees and four former Department of Agrarian Reform&nbsp;officials of 194 counts of graft and malversation over the illegal disbursement of P900 million in Malampaya funds.",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Marcos OKs yearend incentives for government workers",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577157/marcos-oks-yearend-incentives-government-workers",
-      "description": "Qualified regular employees, as well as contract of service and job order workers in government, will receive their cash incentives this Christmas season, President Marcos announced yesterday.",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "VP, allies ask SC to reconsider impeach vote ruling",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577161/vp-allies-ask-sc-reconsider-impeach-vote-ruling",
-      "description": "Vice President Sara Duterte and Senators Robinhood Padilla and Bong Go have filed a &ldquo;very urgent&rdquo; motion calling on the Supreme Court to reverse its decision regarding the Senate impeachment court&rsquo;s ruling on the number of votes to convict her.",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Marcos highlights importance of free, fair press",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577170/marcos-highlights-importance-free-fair-press",
-      "description": "President Marcos yesterday emphasized the need for a free and fair media at a time when the internet is flooded with &ldquo;entertainment&rdquo; and &ldquo;fake news&rdquo; and when just about anyone can spread information.",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Watchdogs walk out, hit Senate ‘Judas’ capitulation",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577180/watchdogs-walk-out-hit-senate-judas-capitulation",
-      "description": "Budget watchdogs walked out of the bicameral conference committee deliberations on the proposed 2027 national budget early yesterday, protesting the restoration of billions of pesos in patronage-driven aid programs.",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "CA confirms appointment of DICT chief",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577186/ca-confirms-appointment-dict-chief",
-      "description": "The Commission on Appointments&nbsp;yesterday confirmed the ad interim appointment of Department of Information and Communications Technology&nbsp;Secretary Robert Joseph Montes de Claro.",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Bicam restores P42.33 billion ‘soft pork’ in 2027 budget",
-      "link": "https://www.philstar.com/headlines/2026/12/16/2577192/bicam-restores-p4233-billion-soft-pork-2027-budget",
-      "description": "The pork barrel allocations in the 2027 national budget &ndash; particularly in public works &ndash; will remain after all, as agreed upon by Senate and House leaders during their bicameral conference that they touted as the most transparent so far, a militant congressman said yesterday.",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Fastest rise in nine months: Cash remittances jump 3% in October",
-      "link": "https://bworldonline.com/top-stories/2026/12/15/801375/fastest-rise-in-nine-months-cash-remittances-jump-3-in-october/",
-      "description": "CASH REMITTANCES from overseas Filipinos grew by 3% year on year in October, the fastest pace in nine months, amid easing global geopolitical tensions and ahead of the holiday season, data from the Bangko Sentral ng Pilipinas (BSP) showed.",
-      "date": "2026-12-15T13:26:52+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2025/06/US-dollar-currency-1-300x200.jpg"
-    },
-    {
-      "title": "ANZ slashes Philippine growth forecasts until 2028",
-      "link": "https://bworldonline.com/top-stories/2026/12/15/801373/anz-slashes-philippine-growth-forecasts-until-2028/",
-      "description": "PHILIPPINE economic growth is projected to slow further through 2028 as stubborn inflation dampens consumption and limits room for further rate hikes, ANZ Research said.",
-      "date": "2026-12-15T13:25:23+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Christmas-decor-2-300x200.jpg"
-    },
-    {
-      "title": "P7.2-trillion budget ready for ratification",
-      "link": "https://bworldonline.com/top-stories/2026/12/15/801372/p7-2-trillion-budget-ready-for-ratification/",
-      "description": "LAWMAKERS reconciled differences in the proposed P7.2-trillion national budget for 2027 early on Tuesday, clearing it for ratification amid criticism over allocations for medical assistance and infrastructure projects.",
-      "date": "2026-12-15T13:25:17+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/proposed-national-budget-300x200.jpg"
-    },
-    {
-      "title": "Electricity bills to reflect lower GEA-All charge",
-      "link": "https://bworldonline.com/top-stories/2026/12/15/801371/electricity-bills-to-reflect-lower-gea-all-charge/",
-      "description": "CONSUMERS will pay lower green energy auction allowance (GEA-All) charges on their electricity bills starting in January after the Energy Regulatory Commission (ERC) approved a reduction in the tariff.",
-      "date": "2026-12-15T13:25:11+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/solar-panel-300x200.jpg"
-    },
-    {
-      "title": "Palace: Marcos will accept whatever verdict Senate gives Vice-President",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801404/palace-marcos-will-accept-whatever-verdict-senate-gives-vice-president/",
-      "description": "MALACAÑANG expressed confidence that senators sitting as judges in Vice-President Sara Duterte-Carpio’s impeachment trial would base their verdict on evidence, saying President Ferdinand R. Marcos, Jr. remains focused on governance as the proceedings near their conclusion.",
-      "date": "2026-12-15T13:23:12+00:00",
+      "title": "VP impeachment trial ends with P818-M wealth dispute ahead of Senate vote",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801732/vp-impeachment-trial-ends-with-p818-m-wealth-dispute-ahead-of-senate-vote/",
+      "description": "THE impeachment trial of Vice-President (VP) Sara Duterte-Carpio ended on Wednesday, with prosecutors and her defense team arguing over a financial analyst’s finding of P817.87 million in unexplained wealth, leaving the Senate to decide whether the evidence warrants her removal from office.",
+      "date": "2026-12-16T13:46:56+00:00",
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2026/12/VP-SARA-041226_VP-SARA-Witness-JR-4-300x200.png"
     },
     {
-      "title": "Marcos approves P20,000 year-end bonus for workers",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801403/marcos-approves-p20000-year-end-bonus-for-workers/",
-      "description": "PRESIDENT Ferdinand R. Marcos, Jr. authorized a one-time incentive of as much as P20,000 for qualified government employees&#8230;",
-      "date": "2026-12-15T13:22:11+00:00",
+      "title": "Marcos to scrutinize 2027 budget as vetoes sought",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801731/marcos-to-scrutinize-2027-budget-as-vetoes-sought/",
+      "description": "PRESIDENT Ferdinand R. Marcos, Jr. will scrutinize the proposed P7.2-trillion national budget for 2027 before signing it into law, as watchdogs urged him to veto questionable allocations for financial assistance and infrastructure and restore funding for education, health and social protection.",
+      "date": "2026-12-16T13:45:55+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/govt-employee-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Open-Bicam-Task-Force-300x200.jpg"
     },
     {
-      "title": "Duterte, senators ask SC to restore 16-vote impeachment threshold",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801402/duterte-senators-ask-sc-to-restore-16-vote-impeachment-threshold/",
-      "description": "VICE-PRESIDENT Sara Duterte-Carpio and Senators Robinhood Ferdinand C. Padilla and Christopher Lawrence T. Go have asked the Supreme&#8230;",
-      "date": "2026-12-15T13:21:10+00:00",
+      "title": "Congressman questions PSALM’s Agus-Pulangi rehabilitation deal",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801730/congressman-questions-psalms-agus-pulangi-rehabilitation-deal/",
+      "description": "A LAWMAKER questioned the proposed public-private partnership (PPP) for the rehabilitation of the Agus-Pulangi hydropower complex in Mindanao, saying the Power Sector Assets and Liabilities Management Corp. (PSALM) should have consulted Congress before proceeding with the project.",
+      "date": "2026-12-16T13:44:54+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/05/Senate-Impeachment-Courth-oath-philstar-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2022/06/Pulangi-300x200.jpg"
     },
     {
-      "title": "Marcos to review P40.37-B medical aid fund",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801401/marcos-to-review-p11-4-b-medical-aid-fund/",
-      "description": "PRESIDENT Ferdinand R. Marcos, Jr. will review the P40.37-billion allocation for the Medical Assistance Program (MAP) in the&#8230;",
-      "date": "2026-12-15T13:20:10+00:00",
+      "title": "SC limits ‘no work, no pay’ rule to work-related compensation",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801729/sc-limits-no-work-no-pay-rule-to-work-related-compensation/",
+      "description": "THE Supreme Court (SC) has ruled that the “no work, no pay” principle applies only to wages and benefits tied to services rendered, ordering the Philippine Associated Smelting and Refining Corp. (PASAR) to pay employees for two rest days that fell during a lawful strike.",
+      "date": "2026-12-16T13:43:54+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/hospital-patient-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2021/03/Supreme-Court-BW-300x164.jpg"
     },
     {
-      "title": "DTI backs proposed advanced industries zone in Tarlac",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801400/dti-backs-proposed-advanced-industries-zone-in-tarlac/",
-      "description": "THE Department of Trade and Industry (DTI) has backed a proposed measure establishing a dedicated industrial zone in&#8230;",
-      "date": "2026-12-15T13:19:47+00:00",
+      "title": "Major Gen. Hate is next PAF chief",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801727/major-gen-hate-is-next-paf-chief/",
+      "description": "PRESIDENT Ferdinand R. Marcos, Jr. picked Major General Alvin M. Hate, the air force’s chief of air staff,&#8230;",
+      "date": "2026-12-16T13:42:09+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/protest-pax-silica-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2025/04/Philippine-Air-Force-FA50-300x200.jpg"
     },
     {
-      "title": "CA confirms DICT chief de Claro",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801399/ca-confirms-dict-chief-de-claro/",
-      "description": "THE Commission on Appointments (CA) on Tuesday confirmed the ad interim appointment of the secretary for the Department&#8230;",
-      "date": "2026-12-15T13:19:45+00:00",
+      "title": "VP: Respect my opposition to Marcos",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801728/vp-respect-my-opposition-to-marcos/",
+      "description": "VICE-PRESIDENT (VP) Sara Duterte-Carpio on Wednesday asked Filipinos to respect her opposition to the Marcos administration, a day&#8230;",
+      "date": "2026-12-16T13:42:00+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/DICT-brief-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2026/09/PHILIPPINES-POLITICS-scaled-e1788666344162-300x200.jpg"
     },
     {
-      "title": "Napoles, 8 others convicted for P900-M Malampaya fund misuse",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801398/napoles-8-others-convicted-for-p900-m-malampaya-fund-misuse/",
-      "description": "THE Sandiganbayan convicted businesswoman Janet L. Napoles and eight others, including a former Agrarian Reform undersecretary, over the&#8230;",
-      "date": "2026-12-15T13:19:42+00:00",
+      "title": "DICT looking into bank disruptions, Palace says",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801726/dict-looking-into-bank-disruptions-palace-says/",
+      "description": "THE Department of Information and Communications Technology (DICT) is already looking into the bank transaction delays that frustrated&#8230;",
+      "date": "2026-12-16T13:41:54+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2022/08/janet-napoles-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2022/01/digital-payments-300x169.jpg"
     },
     {
-      "title": "House OKs multinational minimum tax bill on second reading",
-      "link": "https://bworldonline.com/the-nation/2026/12/15/801462/house-oks-multinational-minimum-tax-bill-on-second-reading/",
-      "description": "THE House of Representatives on Tuesday approved on second reading a measure seeking to impose a 15% minimum&#8230;",
-      "date": "2026-12-15T13:19:39+00:00",
+      "title": "House OKs tax amnesty bill on second reading",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801805/house-oks-tax-amnesty-bill-on-second-reading/",
+      "description": "THE House of Representatives on Wednesday approved on second reading a measure allowing taxpayers to settle unpaid national&#8230;",
+      "date": "2026-12-16T13:41:43+00:00",
       "source": "BusinessWorld",
       "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2021/08/Congress-072417-PCOO-300x200.jpg"
+      "image": "https://bworldonline.com/wp-content/uploads/2023/06/BIR-tax-1-300x200.jpg"
+    },
+    {
+      "title": "Dy calls for early El Niño aid to farmers",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801725/dy-calls-for-early-el-nino-aid-to-farmers/",
+      "description": "HOUSE Speaker Faustino “Bojie” G. Dy III on Wednesday called for the early delivery of government assistance to&#8230;",
+      "date": "2026-12-16T13:41:08+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2022/07/BBM-Marcos-congress-300x193.jpg"
+    },
+    {
+      "title": "BPO employees urge worker-friendly AI law",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801806/bpo-employees-urge-worker-friendly-ai-law/",
+      "description": "A NETWORK of business process outsourcing (BPO) employees called on lawmakers to pass a law on artificial intelligence&#8230;",
+      "date": "2026-12-16T13:40:45+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/10/BPO-Call-center-employee-300x200.jpg"
+    },
+    {
+      "title": "CHR chair, officials suspended over reimbursement anomalies",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801724/chr-chair-officials-suspended-over-reimbursement-anomalies/",
+      "description": "THE Office of the Ombudsman temporarily suspended Commission on Human Rights (CHR) Chairperson Richard P. Palpal-Latoc and three&#8230;",
+      "date": "2026-12-16T13:39:39+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2022/09/Ombusdman-300x200.jpg"
+    },
+    {
+      "title": "Free-meal kitchen opens in Caloocan",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801723/free-meal-kitchen-opens-in-caloocan/",
+      "description": "THE government has opened a Walang Gutom Kitchen in Caloocan City, its sixth free-meal kitchen expected to serve&#8230;",
+      "date": "2026-12-16T13:39:30+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Walang-Gutom-Kitchen-300x200.jpg"
+    },
+    {
+      "title": "AirAsia denies union busting over planned retrenchment",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801721/airasia-denies-union-busting-over-planned-retrenchment/",
+      "description": "PHILIPPINES AirAsia, Inc. on Wednesday denied allegations of union busting over its planned retrenchment of 235 employees, including&#8230;",
+      "date": "2026-12-16T13:38:23+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2021/09/AirAsia-300x200.jpg"
+    },
+    {
+      "title": "Upsilon committed to seeking justice for member’s death",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801720/upsilon-committed-to-seeking-justice-for-members-death/",
+      "description": "THE Upsilon Sigma Phi is committed to seeking answers regarding the death of University of the Philippines student&#8230;",
+      "date": "2026-12-16T13:38:09+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2021/09/UP-Diliman-campus-MISAELBACANI-UP.EDU_.PH_-300x169.jpg"
+    },
+    {
+      "title": "UP Open University offers online course on El Niño",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801753/up-open-university-offers-online-course-on-el-nino/",
+      "description": "THE University of the Philippines Online University (UPOU) launched an online course on El Niño preparedness on Wednesday,&#8230;",
+      "date": "2026-12-16T13:37:58+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/11/UP-Oblation-statues-300x200.jpg"
+    },
+    {
+      "title": "House approves SUC governance reform bill on second reading",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801755/house-approves-suc-governance-reform-bill-on-second-reading/",
+      "description": "THE House of Representatives on Tuesday approved on second reading a measure seeking to strengthen the governance and&#8230;",
+      "date": "2026-12-16T13:37:46+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/09/College-student-300x200.jpg"
+    },
+    {
+      "title": "Skyro, CICC team up to fight fraud, boost cybersecurity",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801754/skyro-cicc-team-up-to-fight-fraud-boost-cybersecurity/",
+      "description": "THE Cybercrime Investigation and Coordinating CENTER (CICC) has partnered with financial technology firm Skyro to strengthen cybersecurity efforts&#8230;",
+      "date": "2026-12-16T13:37:30+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2021/12/hacker-cyber-crime-300x169.jpg"
+    },
+    {
+      "title": "Multi-sector Bangsamoro economic council expanded",
+      "link": "https://bworldonline.com/the-nation/2026/12/16/801757/multi-sector-bangsamoro-economic-council-expanded/",
+      "description": "COTABATO CITY — The still fledgling Bangsamoro Economic and Development Council (BEDC), a socio-economic empowerment facet of the&#8230;",
+      "date": "2026-12-16T13:37:17+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2023/03/BARMM-office-@BANGSAMOROGOVT-300x200.jpg"
+    },
+    {
+      "title": "Ayala to exit IMI as India’s Motherson moves for full takeover",
+      "link": "https://bworldonline.com/corporate/2026/12/16/801708/ayala-to-exit-imi-as-indias-motherson-moves-for-full-takeover/",
+      "description": "AYALA CORP. is divesting its entire stake in Integrated Micro-Electronics, Inc. (IMI) as India-based Samvardhana Motherson International Ltd.&#8230;",
+      "date": "2026-12-16T13:22:14+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/04/IMI-building-300x199.jpg"
+    },
+    {
+      "title": "DITO Telecommunity’s missed interest payments trigger loan default",
+      "link": "https://bworldonline.com/corporate/2026/12/16/801707/dito-telecommunitys-missed-interest-payments-trigger-loan-default/",
+      "description": "DITO Telecommunity Corp.’s (DITO Tel) failure to pay approximately $107.6 million and 74.06 million Chinese yuan in interest due on Tuesday constitutes an event of default under its senior debt facilities, according to its listed parent DITO CME Holdings Corp.",
+      "date": "2026-12-16T13:22:11+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/05/DITO-telco-tower-300x200.jpg"
+    },
+    {
+      "title": "Vista Land settles P3.17-billion bonds through shareholder advances",
+      "link": "https://bworldonline.com/corporate/2026/12/16/801706/vista-land-settles-p3-17-billion-bonds-through-shareholder-advances/",
+      "description": "VILLAR-LED Vista Land &#38; Lifescapes, Inc. (VLL) said it settled its P3.17-billion retail bonds on Tuesday through shareholder&#8230;",
+      "date": "2026-12-16T13:21:52+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Top-Vista-Land-and-Lifescapes-Developments-to-Watch-in-2024-1-300x171.jpg"
+    },
+    {
+      "title": "SC ruling paves way for Junjun Binay’s political comeback",
+      "link": "https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/",
+      "description": "The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project",
+      "date": "2026-12-16T12:54:33+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
+      "link": "https://www.rappler.com/world/middle-east/israel-eisenkot-crackdown-anti-government-protests/",
+      "description": "'Last night's severe and racist incidents in Jerusalem cross a red line and have no place in Israeli society,' says Israeli Prime Minister Gadi Eisenkot",
+      "date": "2026-12-16T12:21:14+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Sea turtles were ‘healthy and full’ before they washed up dead on Romblon shores",
+      "link": "https://www.rappler.com/philippines/luzon/marine-sea-turtles-healthy-before-washed-up-dead-romblon-shores/",
+      "description": "Twelve sea turtle specimens are initially examined in Quezon City and on-site in Romblon",
+      "date": "2026-12-16T11:46:15+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/turtle-necropsy-denr-mimaropa.jpeg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Online banking services suffer December 15 outage",
+      "link": "https://www.rappler.com/technology/online-banking-services-outage-december-15-2026/",
+      "description": "Payday banking woes hit BPI, BDO, UnionBank, and other major Philippine banks",
+      "date": "2026-12-16T11:30:47+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Cavite flood control: 5 firms corner P14 billion — none finished projects on time",
+      "link": "https://www.rappler.com/philippines/luzon/contractors-corner-billions-cavite-flood-control-projects-delayed/",
+      "description": "In the period 2016 to 2025, the five companies each secured an average of P2.8 billion in contracts. The rest of the contractors in the province got an average of only P74 million each.",
+      "date": "2026-12-16T11:30:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/08/Revilla-family-and-Graia-Construction.jpg?resize=75%2C75&crop=409px%2C0px%2C1080px%2C1080px"
+    },
+    {
+      "title": "Ayala to sell full stake in IMI to Indian firm for up to P9.23B",
+      "link": "https://www.rappler.com/business/ayala-imi-sell-stake-india-motherson/",
+      "description": "IMI is set to follow Cirtek Electronics' transfer to foreign hands even as the Philippines pins its manufacturing ambitions on initiatives like Pax Silica",
+      "date": "2026-12-16T11:19:28+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/10/jaza-philippines-oct-16-2026.jpg?resize=75%2C75&crop=470px%2C0px%2C1080px%2C1080px"
+    },
+    {
+      "title": "Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte",
+      "link": "https://www.rappler.com/philippines/defense-closing-argument-sara-duterte-impeachment-trial/",
+      "description": "Lead defense counsel Sheila Sison argues the prosecution failed to present evidence to prove unexplained wealth allegations vs Duterte",
+      "date": "2026-12-16T11:19:12+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
     }
   ]
 }
