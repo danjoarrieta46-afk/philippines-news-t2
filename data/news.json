@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T16:44:42.473036+00:00",
+  "updated": "2026-12-16T23:20:02.705424+00:00",
   "items": [
+    {
+      "title": "Judgment day: Impeachment court decides on political fate of Sara Duterte",
+      "link": "https://www.rappler.com/philippines/senate-court-decides-fate-sara-duterte-impeachment-trial-december-17-2026/",
+      "description": "The consequential vote will determine whether Vice President Sara Duterte gets to keep her job, and be allowed to run for president in 2028",
+      "date": "2026-12-16T23:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
     {
       "title": "Marcos Jr. cites 22 overseas Pinoys, groups",
       "link": "https://www.philstar.com/headlines/2026/12/17/2577327/marcos-jr-cites-22-overseas-pinoys-groups",
@@ -396,15 +405,6 @@
       "source": "Rappler",
       "category": "news",
       "image": "https://www.rappler.com/tachyon/2026/10/jaza-philippines-oct-16-2026.jpg?resize=75%2C75&crop=470px%2C0px%2C1080px%2C1080px"
-    },
-    {
-      "title": "Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte",
-      "link": "https://www.rappler.com/philippines/defense-closing-argument-sara-duterte-impeachment-trial/",
-      "description": "Lead defense counsel Sheila Sison argues the prosecution failed to present evidence to prove unexplained wealth allegations vs Duterte",
-      "date": "2026-12-16T11:19:12+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
     }
   ]
 }
