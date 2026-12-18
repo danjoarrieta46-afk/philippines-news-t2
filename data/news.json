@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-17T20:57:50.422453+00:00",
+  "updated": "2026-12-18T00:21:19.136726+00:00",
   "items": [
+    {
+      "title": "Energy crisis, BARMM elections, and everything in between: Regions in 2026",
+      "link": "https://www.rappler.com/philippines/regions-wrap-2026/",
+      "description": "As another year closes, let's look back at 2026's biggest stories from the regions",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/01/photo_2026-01-07-13.55.10.jpeg?resize=75%2C75&crop=182px%2C0px%2C642px%2C642px"
+    },
+    {
+      "title": "[READOUT] A bruising year for business, and the road ahead",
+      "link": "https://www.rappler.com/voices/newsletters/readout-philippine-economy-stock-market-problems-2026/",
+      "description": "From pandemic-era stock market lows to stubbornly high inflation and power prices, here’s what businesses face heading into 2027",
+      "date": "2026-12-17T23:30:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/image-19.png?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Prosecution basks in Sara conviction win, but new challenges arise",
+      "link": "https://www.rappler.com/philippines/prosecution-basks-win-sara-duterte-conviction-impeachment-trial/",
+      "description": "New obstacles include a Supreme Court question that Sara is expected to drag out, and finding a common candidate against other Duterte forces in 2028",
+      "date": "2026-12-17T23:30:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.youtube.com/embed/AtXmF4thxeI"
+    },
     {
       "title": "ICC rejects additional evidence vs Duterte",
       "link": "https://www.philstar.com/headlines/2026/12/18/2577573/icc-rejects-additional-evidence-vs-duterte",
@@ -378,33 +405,6 @@
       "source": "Rappler",
       "category": "news",
       "image": "https://www.rappler.com/tachyon/2026/12/sara-MBC.png?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "[Inside the Newsroom] Romualdez’s P445-M property: Imagine what services the amount could’ve funded",
-      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-martin-romualdez-property-public-funds-services/",
-      "description": "An arrest or a case filing is not the end of accountability. There are still questions to pursue, public resources to trace, and communities waiting for answers.",
-      "date": "2026-12-17T10:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Emotional Zubiri casts crucial 14th vote in Sara Duterte trial",
-      "link": "https://www.rappler.com/philippines/emotional-migz-zubiri-vote-convict-sara-duterte-impeachment-trial/",
-      "description": "Senator-judge Migz Zubiri also reiterates his plan to retire from politics after his term ends in 2028",
-      "date": "2026-12-17T09:51:48+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.youtube.com/embed/AH-Im4f34Ek"
-    },
-    {
-      "title": "Sara Duterte ousted, perpetually barred from public office",
-      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/",
-      "description": "(2nd UPDATE) She becomes the first vice president in Philippine history to be removed from office, and the second impeached official to be convicted after former chief justice Renato Corona in 2012",
-      "date": "2026-12-17T08:58:22+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/senate.jpeg?resize=75%2C75&crop=538px%2C0px%2C1087px%2C1087px"
     }
   ]
 }
