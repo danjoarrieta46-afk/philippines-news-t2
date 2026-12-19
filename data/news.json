@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-19T12:57:37.234225+00:00",
+  "updated": "2026-12-19T17:29:40.631093+00:00",
   "items": [
+    {
+      "title": "DND welcomes boost in Philippines-Japan defense ties",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2577996/dnd-welcomes-boost-philippines-japan-defense-ties",
+      "description": "The Department of National Defense&nbsp;welcomed yesterday the Japanese Cabinet&rsquo;s approval of three vital security documents that boost defense relations between the Philippines and Japan.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Jinggoy maintains innocence amid bail denial",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2577998/jinggoy-maintains-innocence-amid-bail-denial",
+      "description": "Following the Sandiganbayan Fifth Division&rsquo;s denial of his petition for bail, Sen. Jinggoy Estrada on Friday maintained his innocence and announced plans to file a motion for reconsideration before the anti-graft court over a P573-million plunder case linked to an alleged flood control kickback scheme.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Cayetano defends ‘mistrial’ vote",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578000/cayetano-defends-mistrial-vote",
+      "description": "Senate Minority Leader Alan Peter Cayetano stood by his vote for a &ldquo;mistrial&rdquo; in the impeachment trial of ousted vice president Sara Duterte, saying unresolved questions about fairness and constitutionality led him to reject both acquittal and conviction.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "A reminder for public officials: Take SALNs seriously",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578007/reminder-public-officials-take-salns-seriously",
+      "description": "House lead prosecutor Batangas Rep. Gerville Luistro reminded government officials to take their wealth declarations seriously, considering that it caused the ouster of former vice president Sara Duterte.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Up to ombudsman to pursue cases against Duterte",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578010/ombudsman-pursue-cases-against-duterte",
+      "description": "It is now up to&nbsp;Ombudsman Jesus Crispin Remulla if he wants to pursue criminal cases against former vice president Sara Duterte for her alleged unexplained wealth after she was convicted by the Senate impeachment court on Thursday.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "‘Love, not decorations, makes Christmas’",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578013/love-not-decorations-makes-christmas",
+      "description": "The best Christmas decorations are not bought in stores or hung on walls but are found in hearts filled with love, compassion and forgiveness, Cebu Archbishop Albert Uy said in his Misa de Gallo homily yesterday.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "House to apply same standards if Marcos is impeached",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578016/house-apply-same-standards-if-marcos-impeached",
+      "description": "The same standards will be applied by the House of Representatives should an impeachment complaint be filed against President Marcos, Batangas 2nd&nbsp;District Rep. Gerville Luistro said yesterday.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Court defers Teves release",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578021/court-defers-teves-release",
+      "description": "After approving his bail petition, a Manila Regional Trial Court deferred the release of expelled Negros Oriental Rep. Arnolfo Teves Jr. on Friday.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "ICC revises Duterte trial schedule",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578023/icc-revises-duterte-trial-schedule",
+      "description": "Trial judges of the International Criminal Court have revised the daily schedule for the crimes against humanity trial of former president Rodrigo Duterte, which is set to resume on Jan. 12.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "66% of Pinoys expect happy Christmas – SWS",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578029/66-pinoys-expect-happy-christmas-sws",
+      "description": "Two in every three adult Filipinos expect a happy Christmas this year, although the proportion dipped slightly from last year, according to a Social Weather Stations&nbsp;survey.",
+      "date": "2026-12-19T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
     {
       "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
       "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
@@ -20,7 +110,7 @@
       "image": "https://www.rappler.com/tachyon/2026/12/politicontractors.jpeg?resize=75%2C75&crop_strategy=attention"
     },
     {
-      "title": "Sara Duterte: The best President we never had?",
+      "title": "Sara Duterte: The best president we never had?",
       "link": "https://www.rappler.com/people/newsmakers/sara-duterte-best-president-we-never-had/",
       "description": "Conviction may end a presidential ambition, but not necessarily the political movement behind it",
       "date": "2026-12-19T10:00:00+00:00",
