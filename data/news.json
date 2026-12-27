@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T22:56:10.033278+00:00",
+  "updated": "2026-12-27T02:18:48.973939+00:00",
   "items": [
+    {
+      "title": "My uncle is a farmer, and he buys rice to feed his family",
+      "link": "https://www.rappler.com/people/neighbors/nueva-ecija-farmers-debts-lack-government-support/",
+      "description": "If only the government cared enough for the farmers, they who feed the country would not end up selling rice fields nor harvesting nothing but husks",
+      "date": "2026-12-27T01:15:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
     {
       "title": "Angara: A simple ‘how are you’ makes a difference",
       "link": "https://www.philstar.com/headlines/2026/12/27/2579382/angara-simple-how-are-you-makes-difference",
@@ -171,15 +180,6 @@
       "source": "Rappler",
       "category": "news",
       "image": "https://www.youtube.com/embed/4GeUJrNNa94"
-    },
-    {
-      "title": "In my close-knit Aklan town, live coverage of drug raid raises questions",
-      "link": "https://www.rappler.com/people/neighbors/ibajay-aklan-close-knit-town-questions-live-coverage-drug-raid/",
-      "description": "A face on a screen may be recognized by neighbors, classmates, or employers — long after the feed ends",
-      "date": "2026-12-26T01:26:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
     },
     {
       "title": "National Artist for Music Alfredo Buenaventura, 98",
