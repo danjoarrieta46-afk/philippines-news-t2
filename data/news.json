@@ -1,6 +1,240 @@
 {
-  "updated": "2026-12-28T00:38:02.763908+00:00",
+  "updated": "2026-12-28T07:45:17.862877+00:00",
   "items": [
+    {
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "link": "https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/",
+      "description": "Singapore's Megaspeed faces criminal charges for allegedly smuggling $160 million worth of Nvidia chips to China, raising international scrutiny over export violations and AI technology access",
+      "date": "2026-12-28T07:10:33+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "In Kalinga’s Awichon, a village preserves ancestral life for its youth",
+      "link": "https://www.rappler.com/people/human-interest/kalinga-awichon-cultural-village-preserves-ancestral-life/",
+      "description": "The family of National Living Treasure Alonzo Saclag never intended to build a tourist attraction. They wanted younger generations of Kalinga to know how their ancestors lived.",
+      "date": "2026-12-28T07:10:18+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/Kalinga-Awichon-2-scaled.jpeg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Philippines asks Russia to withdraw Filipinos from front lines in Ukraine",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579613/philippines-asks-russia-withdraw-filipinos-front-lines-ukraine",
+      "description": "Russian authorities are reviewing cases of Filipinos recruited into their military, the DFA says.",
+      "date": "2026-12-28T06:58:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Philippine central bank mulls ending bond-loss relief for banks",
+      "link": "https://bworldonline.com/bloomberg/2026/12/28/803492/philippine-central-bank-mulls-ending-bond-loss-relief-for-banks/",
+      "description": "THE Philippine central bank plans to end a measure that helps prevent temporary bond market losses from eroding&#8230;",
+      "date": "2026-12-28T06:46:03+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2023/10/BSP_3819-300x200.jpg"
+    },
+    {
+      "title": "Priests not above the law, DSWD says after priest's homily about teen's body",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579610/priests-not-above-law-dswd-says-after-priests-homily-about-teens-body",
+      "description": "DSWD invokes the Safe Spaces Act over a Pasig priest&#39;s remarks about a teenager.",
+      "date": "2026-12-28T06:05:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "SM Mall of Asia and GMA Network to ring in 2027 with star-studded Kapuso Countdown",
+      "link": "https://www.rappler.com/brandrap/sm-mall-of-asia-gma-network-kapuso-new-year-countdown-2027/",
+      "description": "December Avenue, ALAMAT, KAIA, Angela Ken, and the much-awaited return of Alden Richards headline a milestone New Year's Eve celebration at MOA",
+      "date": "2026-12-28T05:59:46+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/kv-portrait.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "After Sara’s ouster: What next for the anti-corruption movement?",
+      "link": "https://www.rappler.com/voices/thought-leaders/after-sara-duterte-ouster-next-steps-anti-corruption-movement/",
+      "description": "The anti-corruption movement should make elections, rather than the courts, its primary focus. Because of the country’s broken legal system, many politicians, especially the big fish, get away with corruption and just get back into the game.",
+      "date": "2026-12-28T05:31:59+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Supreme Court in 2026: Landmark rulings that shaped Philippine law",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579590/supreme-court-2026-landmark-rulings-shaped-philippine-law",
+      "description": "Our year-end roundup explains 13 significant rulings and why they matter to Filipinos.",
+      "date": "2026-12-28T05:11:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "SM Mall of Asia and GMA Network Ring in 2027 with Star-Studded Kapuso Countdown",
+      "link": "https://bworldonline.com/spotlight/2026/12/28/803481/sm-mall-of-asia-and-gma-network-ring-in-2027-with-star-studded-kapuso-countdown/",
+      "description": "December Avenue, ALAMAT, KAIA, Angela Ken, and the much-awaited return of Alden Richards headline a milestone New Year&#8217;s&#8230;",
+      "date": "2026-12-28T05:09:49+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/MOA-NYE-2027-1200-x-630-PX_COVER-PHOTO-300x158.webp"
+    },
+    {
+      "title": "Fuel prices slightly rise on December 29 after two rollbacks",
+      "link": "https://www.rappler.com/business/fuel-prices-adjustments-december-29-2026/",
+      "description": "The government's fuel subsidy program for qualified public utility vehicles, which has cost the government more than P1.7 billion so far, will also end by December 31",
+      "date": "2026-12-28T05:02:01+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "link": "https://bworldonline.com/technology/2026/12/28/803478/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips/",
+      "description": "SINGAPORE — Singapore prosecutors charged cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia&#8230;",
+      "date": "2026-12-28T04:57:55+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/11/Megaspeed-logo-300x157.jpg"
+    },
+    {
+      "title": "Hackers breached Samsung Electronics’ systems by infiltrating vendor, MP says",
+      "link": "https://bworldonline.com/technology/2026/12/28/803475/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says/",
+      "description": "SEOUL — The hacking of a vendor to Samsung Electronics led to a breach of the chipmaker&#8217;s cloud&#8230;",
+      "date": "2026-12-28T04:51:13+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/05/Samsung-300x200.jpg"
+    },
+    {
+      "title": "Fireworks injuries rise 36% despite holiday safety warnings",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579602/fireworks-injuries-rise-36-despite-holiday-safety-warnings",
+      "description": "Children aged 10 to 14 were the most affected, while 64% of victims had personally lit firecrackers.",
+      "date": "2026-12-28T04:27:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Can a senator run a private business? The Camille Villar case",
+      "link": "https://www.rappler.com/business/can-senator-run-private-camille-villar-vista-land-malls-case/",
+      "description": "How far can a senator go in running a private business while serving the public?",
+      "date": "2026-12-28T04:14:43+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.youtube.com/embed/mYXtrIXIxfY"
+    },
+    {
+      "title": "BIR promotes 914 personnel ahead of Christmas, highlights merit-based career growth",
+      "link": "https://bworldonline.com/spotlight/2026/12/28/803469/bir-promotes-914-personnel-ahead-of-christmas-highlights-merit-based-career-growth/",
+      "description": "The Bureau of Internal Revenue (BIR) has promoted 914 employees in time for the holidays, underscoring how competence&#8230;",
+      "date": "2026-12-28T03:35:05+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Com_Ligon-OL-200x300.gif"
+    },
+    {
+      "title": "Phivolcs records minor strombolian activity at Mayon; Alert Level 2 stays",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579597/phivolcs-records-minor-strombolian-activity-mayon-alert-level-2-stays",
+      "description": "State volcanologists recorded early Monday, December 28, weak bursts of lava at the crater of Mayon Volcano in Albay.",
+      "date": "2026-12-28T03:11:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Villar’s Vista Land gets last-minute extension on P8.2-B debt",
+      "link": "https://www.rappler.com/business/villar-vista-land-debt-corporate-note-extension/",
+      "description": "(1st UPDATE) The Villars have been dogged by debt, with Vista Land missing a separate P3.17-billion bond payment deadline before settling it on the very last day of its grace period",
+      "date": "2026-12-28T02:49:29+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/vista-land-paolo-villar-dec-15-2026.jpg?resize=75%2C75&crop=416px%2C0px%2C1080px%2C1080px"
+    },
+    {
+      "title": "FACT CHECK: Reports of Marcos suffering a stroke not true, says Malacañang",
+      "link": "https://www.rappler.com/newsbreak/fact-check/reports-ferdinand-marcos-jr-suffering-stroke-not-true/",
+      "description": "Speculation about the President’s health started to spread after Marcos skipped the Armed Forces of the Philippines’ anniversary celebration on December 21, 2026",
+      "date": "2026-12-28T02:48:36+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-reports-ferdinand-marcos-jr-suffering-stroke-not-true.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Generally fair weather expected for New Year celebrations",
+      "link": "https://www.philstar.com/weather/2026/12/28/2579594/generally-fair-weather-expected-new-year-celebrations",
+      "description": "Here&#39;s PAGASA&#39;s weather outlook for the week.",
+      "date": "2026-12-28T01:44:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "France’s Mistral says security incident hit sandboxes",
+      "link": "https://bworldonline.com/technology/2026/12/28/803467/frances-mistral-says-security-incident-hit-sandboxes/",
+      "description": "FRENCH AI startup Mistral said on Sunday that it suffered a “security incident” that affected some of its&#8230;",
+      "date": "2026-12-28T01:35:17+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/artificial-intelligence-AI-300x200.jpg"
+    },
+    {
+      "title": "Serbia’s Saicic wins presidential vote",
+      "link": "https://bworldonline.com/world/2026/12/28/803463/serbias-saicic-wins-presidential-vote/",
+      "description": "BELGRADE — Serbia&#8217;s Radomir Saicic won a presidential race boycotted by the main opposition party and overshadowed by&#8230;",
+      "date": "2026-12-28T01:30:47+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/SERBIA-ELECTION-PRESIDENT-SAICIC-300x200.webp"
+    },
+    {
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "link": "https://bworldonline.com/world/2026/12/28/803459/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/",
+      "description": "WASHINGTON — Democratic lawmakers and some Republicans voiced alarm over the weekend at the possibility that President Donald&#8230;",
+      "date": "2026-12-28T01:29:29+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/CUBA-300x203.webp"
+    },
+    {
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "link": "https://bworldonline.com/world/2026/12/28/803456/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
+      "description": "US President Donald Trump said on Sunday he would allow a bill meant to curb China&#8217;s access to&#8230;",
+      "date": "2026-12-28T01:25:07+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/11/TRUMP-ASEAN-300x200.jpg"
+    },
+    {
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+      "link": "https://www.rappler.com/world/us-canada/democrats-republicans-warn-against-trump-attack-cuba/",
+      "description": "The lawmakers say an attack without congressional approval would be illegal and could plunge the United States into another costly war",
+      "date": "2026-12-28T01:18:47+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "[New Rx] From DOH reforms to zero balance billing, and what Taiwan can teach us",
+      "link": "https://www.rappler.com/voices/thought-leaders/new-rx-doh-reforms-healthcare-investment-services-lessons-taiwan/",
+      "description": "Prioritizing discretionary medical ayuda over health infrastructure, institutions, and productive capacity may soon haunt the Philippines",
+      "date": "2026-12-28T01:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/Evolution-of-hospital-protection.jpg?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "VP hopes President Marcos will veto flagged items in budget",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579480/vp-hopes-president-marcos-will-veto-flagged-items-budget",
+      "description": "With budget watchdogs flagging questionable appropriations in the proposed P7.2-trillion 2027 national budget, Vice President Vicente Sotto III yesterday expressed optimism that President Marcos will exercise his veto powers.",
+      "date": "2026-12-27T17:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
     {
       "title": "Samsung Electronics Philippines names Solve for Tomorrow 2026 grand winners",
       "link": "https://bworldonline.com/sparkup/2026/12/28/803246/samsung-electronics-philippines-names-solve-for-tomorrow-2026-grand-winners/",
@@ -59,69 +293,6 @@
       "title": "Sea turtle deaths in Romblon up for Senate inquiry",
       "link": "https://www.philstar.com/headlines/2026/12/28/2579467/sea-turtle-deaths-romblon-senate-inquiry",
       "description": "The Senate is poised to investigate the mass mortality of endangered sea turtles in Romblon and adjacent waters, where the death toll has reached 272, Sen. Erwin Tulfo said yesterday.",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Senate to tackle removal of system loss charges",
-      "link": "https://www.philstar.com/headlines/2026/12/28/2579468/senate-tackle-removal-system-loss-charges",
-      "description": "The Senate is set to prioritize removing non-technical system-loss charges from consumers&rsquo; electricity bills after the measures were sidelined by the impeachment process and the 2027 national budget bill, Senate President Sherwin Gatchalian has said.",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Pag-IBIG Fund assets reach P1.365 trillion",
-      "link": "https://www.philstar.com/headlines/2026/12/28/2579469/pag-ibig-fund-assets-reach-p1365-trillion",
-      "description": "Total assets of Pag-IBIG Fund have reached P1.365 trillion as of October amid record-high members&rsquo; savings and strong growth in loan releases during the year.",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Palace: P8 billion given to scholars, programs in 40,263 barangays",
-      "link": "https://www.philstar.com/headlines/2026/12/28/2579470/palace-p8-billion-given-scholars-programs-40263-barangays",
-      "description": "The government has distributed P8 billion to support the development programs and scholars of more than 40,000 barangays,&nbsp;Malaca&ntilde;ang said yesterday.",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Sara does not speak for entire opposition – Sotto",
-      "link": "https://www.philstar.com/headlines/2026/12/28/2579471/sara-does-not-speak-entire-opposition-sotto",
-      "description": "Sara Duterte may not want reconciliation with President Marcos, but she does not speak for the entire opposition, according to Vice President Vicente Sotto III.",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Lacson to Sotto: Focus on work, not distractions",
-      "link": "https://www.philstar.com/headlines/2026/12/28/2579472/lacson-sotto-focus-work-not-distractions",
-      "description": "As Vice President Vicente Sotto III begins his new role in government, Sen. Panfilo Lacson has urged him to pay no attention to detractors who only wish to sow discord.",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Anti-dynasty people’s initiative starts this January",
-      "link": "https://www.philstar.com/headlines/2026/12/28/2579473/anti-dynasty-peoples-initiative-starts-january",
-      "description": "A group pushing for a stronger law versus political dynasties is aiming to gather an estimated 7.5 million signatures starting in the new year.",
-      "date": "2026-12-27T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "President Marcos, NGCP officials discuss lower power costs",
-      "link": "https://www.philstar.com/headlines/2026/12/28/2579475/president-marcos-ngcp-officials-discuss-lower-power-costs",
-      "description": "President Marcos met with National Grid Corp. of the Philippines vice chairman Henry Sy Jr. and NGCP president and CEO Anthony Almeda to discuss initiatives aimed at strengthening the country&rsquo;s power grid and reducing electricity costs, including Project Airbag and a proposed 10-year national electricity cost reduction program.",
       "date": "2026-12-27T16:00:00+00:00",
       "source": "Philstar.com",
       "category": "news",
@@ -234,177 +405,6 @@
       "source": "BusinessWorld",
       "category": "business",
       "image": "https://bworldonline.com/wp-content/uploads/2022/09/Ombusdman-300x200.jpg"
-    },
-    {
-      "title": "Blog psychology: For youth’s mental health, no need to log off, just write safely",
-      "link": "https://www.rappler.com/science/life-health/blog-psychology-youth-writing-safe-spaces/",
-      "description": "Writing honestly online is a cheap source of resilience. Schools and NGOs should teach it, and teach it safely.",
-      "date": "2026-12-27T12:30:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "From resilience to productivity: The next challenge for Philippine growth",
-      "link": "https://bworldonline.com/opinion/2026/12/27/803345/from-resilience-to-productivity-the-next-challenge-for-philippine-growth/",
-      "description": "(This column contains excerpts from a forthcoming lecture before business executives and graduate students from New York University’s&#8230;",
-      "date": "2026-12-27T12:21:11+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/job-fair-2-300x200.jpg"
-    },
-    {
-      "title": "Remembering OD",
-      "link": "https://bworldonline.com/opinion/2026/12/27/803344/remembering-od/",
-      "description": "Onofre D. Corpuz, or OD, as his friends and colleagues called him, would have turned 100 on Dec.&#8230;",
-      "date": "2026-12-27T12:20:35+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/OD-Corpuz-100th_ART-CARD-scaled-1-300x200.jpg"
-    },
-    {
-      "title": "Sotto voce, entr’acte",
-      "link": "https://bworldonline.com/opinion/2026/12/27/803343/sotto-voce-entracte/",
-      "description": "Wolfgang Amadeus Mozart set the main verse of the 13th century Latin Eucharist hymn “Ave verum corpus” to&#8230;",
-      "date": "2026-12-27T12:20:23+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Sotto-voce-entr-acte-300x300.jpg"
-    },
-    {
-      "title": "Shaping healthier communities through partnerships",
-      "link": "https://bworldonline.com/opinion/2026/12/27/803342/shaping-healthier-communities-through-partnerships/",
-      "description": "Building healthier communities requires more than investments in medicines, vaccines, healthcare facilities, and technology. It requires bringing together&#8230;",
-      "date": "2026-12-27T12:19:04+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/blood-donation-300x200.jpg"
-    },
-    {
-      "title": "Eala hanging out with friends while gunning for WTA crown",
-      "link": "https://bworldonline.com/sports/2026/12/27/803377/eala-hanging-out-with-friends-while-gunning-for-wta-crown/",
-      "description": "THE 2027 WTA Season beckons and Alexandra “Alex” Eala is looking forward to hanging out with her closest&#8230;",
-      "date": "2026-12-27T12:12:38+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/wta-eala-300x200.jpg"
-    },
-    {
-      "title": "Two new teams joining Premier Volleyball League after PVL All-Filipino Conference conclusion",
-      "link": "https://bworldonline.com/sports/2026/12/27/803376/two-new-teams-joining-premier-volleyball-league-after-pvl-all-filipino-conference-conclusion/",
-      "description": "THE PREMIER Volleyball League (PVL) could have two new teams right after its All-Filipino Conference’s conclusion in April&#8230;",
-      "date": "2026-12-27T12:12:19+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/PVL_2024_-_Sherwin_Malonzo-8334-300x200.jpg"
-    },
-    {
-      "title": "Joe Burrow throws four TDs as Bengals rout Colts",
-      "link": "https://bworldonline.com/sports/2026/12/27/803375/joe-burrow-throws-four-tds-as-bengals-rout-colts/",
-      "description": "JOE BURROW threw four touchdown (TDs)passes and Jordan Battle had two of Cincinnati’s four interceptions as the visiting&#8230;",
-      "date": "2026-12-27T12:11:58+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/10/Sport-2026-default-300x169.jpg"
-    },
-    {
-      "title": "Sixers’ LeBron James moves to save Nike deal with basketball league exit",
-      "link": "https://bworldonline.com/sports/2026/12/27/803374/sixers-lebron-james-moves-to-save-nike-deal-with-basketball-league-exit/",
-      "description": "LEBRON JAMES said on Wednesday he would sell his stake in the Futures Basketball League to preserve his&#8230;",
-      "date": "2026-12-27T12:11:48+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/10/Basketball-2026-default-300x169.jpg"
-    },
-    {
-      "title": "Cooper Flagg pours in 41 points as Mavericks surge past Suns",
-      "link": "https://bworldonline.com/sports/2026/12/27/803372/cooper-flagg-pours-in-41-points-as-mavericks-surge-past-suns/",
-      "description": "COOPER FLAGG recorded 41 points and 15 assists on Saturday to help the Dallas Mavericks rally for a&#8230;",
-      "date": "2026-12-27T12:11:38+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/10/Basketball2-2026-default-300x169.jpg"
-    },
-    {
-      "title": "Sotto seeks smaller vice presidential security detail",
-      "link": "https://www.rappler.com/philippines/tito-sotto-vice-president-security/",
-      "description": "Vice President Tito Sotto prefers a smaller security detail than Sara Duterte, who faced criticism over the size of her contingent",
-      "date": "2026-12-27T09:06:45+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
-      "link": "https://www.rappler.com/philippines/mindanao/beyond-duterte-family-regional-identity/",
-      "description": "To insist that being Mindanaoan means standing with one political family is to deny the very diversity that makes the region what it is",
-      "date": "2026-12-27T09:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/BBM-MIGZ-SARA.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
-      "link": "https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/",
-      "description": "Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate",
-      "date": "2026-12-27T08:22:19+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Marcos signs measure creating specialty hospital for seniors",
-      "link": "https://www.rappler.com/philippines/marcos-signs-geriatric-center-act/",
-      "description": "The Philippine Geriatric Center Act establishes the Philippine Geriatric Center under the Department of Health's supervision",
-      "date": "2026-12-27T07:14:15+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Senate urged to pass measure abolishing travel tax",
-      "link": "https://www.rappler.com/philippines/senate-pressed-pass-measure-scrapping-travel-tax/",
-      "description": "Tax reform advocate Mon Abrea questions the delay in passing the proposed legislation, and urges senators to honor their commitment to scrap the travel tax",
-      "date": "2026-12-27T05:20:23+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/02/image2.jpeg?resize=75%2C75&crop=188px%2C0px%2C599px%2C599px"
-    },
-    {
-      "title": "Analysts warn Sara ouster doesn’t extinguish Duterte base",
-      "link": "https://www.rappler.com/philippines/analysts-warn-sara-ouster-does-not-extinguish-duterte-base-map-scenarios-2028/",
-      "description": "'Sara Duterte’s conviction resolves a potential constitutional crisis in the Senate, but it does nothing to heal the deep cleavages between Imperial Manila and the south,' academics Julio Teehankee and Mark Thompson write",
-      "date": "2026-12-27T04:47:32+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/SARA-DOWNFALL.jpg?resize=75%2C75&crop=388px%2C0px%2C1080px%2C1080px"
-    },
-    {
-      "title": "2026: The year that was, in photos",
-      "link": "https://www.rappler.com/world/2026-biggest-news-in-photos/",
-      "description": "A recap of news, sports, lifestyle, entertainment, and human interest images from the Philippines and around the globe",
-      "date": "2026-12-27T04:23:41+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/nicolas-maduro-new-york-courthouse-january-5-2026-001-scaled.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "[Two Pronged] Did releasing my sexual urges help me overcome my depression?",
-      "link": "https://www.rappler.com/people/human-interest/two-pronged-mental-health-sexually-active/",
-      "description": "A letter sender's coping mechanism was to be sexually active. But can it actually improve your mental health?",
-      "date": "2026-12-27T03:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Until when do we pay the price of resilience?",
-      "link": "https://www.rappler.com/people/neighbors/stop-exploiting-filipinos-resilience-deliver-better-services/",
-      "description": "Let us picture a Philippines where we do not need to adjust ourselves to a rotten system that always asks for more, yet doesn't give us what we deserve",
-      "date": "2026-12-27T03:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2023/03/tl-kids-tired.jpg?resize=75%2C75&crop=412px%2C0px%2C1080px%2C1080px"
     }
   ]
 }
