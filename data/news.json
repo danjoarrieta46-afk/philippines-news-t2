@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-29T09:52:25.817063+00:00",
+  "updated": "2026-12-29T17:43:50.179366+00:00",
   "items": [
+    {
+      "title": "How SM Supermalls and its tenants collaborate to use water responsibly",
+      "link": "https://bworldonline.com/spotlight/2026/12/30/803740/how-sm-supermalls-and-its-tenants-collaborate-to-use-water-responsibly/",
+      "description": "Tenants employ daily practices to save and safeguard water SM Supermalls’ commitment to water conservation is a responsibility&#8230;",
+      "date": "2026-12-29T16:02:11+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/SM-4-OL-300x225.gif"
+    },
+    {
+      "title": "DepEd shifts focus to school-level reforms after PISA gains",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579897/deped-shifts-focus-school-level-reforms-after-pisa-gains",
+      "description": "The Department of Education&nbsp;is shifting its focus to translating improved international assessment scores into school-level interventions following significant improvements in Filipino students&rsquo; scores in the 2025 Program for International Student Assessment .",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Monsoon weakens as year-end nears",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579898/monsoon-weakens-year-end-nears",
+      "description": "The northeast monsoon has weakened as the year-end draws near, according to the Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Go receives overwhelming welcome from OFWs in Hong Kong",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579899/go-receives-overwhelming-welcome-ofws-hong-kong",
+      "description": "Sen. Bong Go was greeted with cheers from overseas Filipino workers&nbsp;during a recent visit to Central, Hong Kong, where a simple stop for his favorite spaghetti turned into a two-hour gathering with fellow Filipinos celebrating the holiday season away from home.",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "PNP urges revelers: Use torotot",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579901/pnp-urges-revelers-use-torotot",
+      "description": "After the Department of Health&nbsp;reported that the latest fireworks-related injuries in the country have climbed to 176, the Philippine National Police urged people to use torotot or horns as noisemakers to celebrate the New Year.",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Palace: Promoting unity not meant to weaken DDS camp",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579905/palace-promoting-unity-not-meant-weaken-dds-camp",
+      "description": "Malaca&ntilde;ang has disputed the claim that the administration is seeking to reconcile with its critics to weaken the Duterte-aligned opposition, maintaining that President Marcos would not abandon efforts to promote accountability for the sake of relationships.",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "DMW: 200 Pinoys at US naval base safe after strikes",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579926/dmw-200-pinoys-us-naval-base-safe-after-strikes",
+      "description": "Around 200 Filipino migrant workers employed by contractors at the United States naval base in Guantanamo Bay, Cuba are safe amid heightened tensions following US military strikes in the Caribbean nation, the Department of Migrant Workers&nbsp;said yesterday.",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "35 frat men, UP execs may face hazing raps",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579927/35-frat-men-execs-may-face-hazing-raps",
+      "description": "At least 35 people, most of whom are senior and junior members of the Upsilon Sigma Phi fraternity, and University of the Philippines officials are facing criminal complaints in connection with the death of UP-Diliman student Nico Sebastian Roque allegedly due&nbsp;to hazing.",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Rizal’s last gambit: His P7.8 million chess set unveiled today",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579931/rizals-last-gambit-his-p78-million-chess-set-unveiled-today",
+      "description": "Jose Rizal&rsquo;s personal chess set, composed of 32 ivory discs he painstakingly hand-painted, will be unveiled to the public today, Dec. 30, at the National Museum of the Philippines at T.M. Kalaw Street, Ermita.",
+      "date": "2026-12-29T16:00:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Philippines pushes for ‘maximum restraint’ amid US-Cuba tensions | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-29-2026/",
+      "description": "Today’s headlines: US-Cuba relations, Russia, Alex Eala",
+      "date": "2026-12-29T14:00:00+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Philippine trade deficit balloons in November",
+      "link": "https://bworldonline.com/top-stories/2026/12/29/803853/philippine-trade-deficit-balloons-in-november/",
+      "description": "THE PHILIPPINES’ trade-in-goods deficit ballooned to nearly $7 billion in November, driven by higher imports of semiconductor inputs and petroleum products, according to government data.",
+      "date": "2026-12-29T13:29:04+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/USA-TRUMP-TARIFFS-PHILIPPINES-1-300x200.jpg"
+    },
+    {
+      "title": "BSP says inflation likely eased in December",
+      "link": "https://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december/",
+      "description": "LOWER PRICES of fuel, rice, and vegetables may have extended the Philippines’ disinflation in December, but lingering price pressures likely held the headline print still well above the Bangko Sentral ng Pilipinas’ (BSP) target.",
+      "date": "2026-12-29T13:28:18+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/sari-sari-store-300x200.jpg"
+    },
+    {
+      "title": "Peso’s record lows, stock slump mark turbulent 2026",
+      "link": "https://bworldonline.com/top-stories/2026/12/29/803851/pesos-record-lows-stock-slump-mark-turbulent-2026/",
+      "description": "PHILIPPINE financial markets ended 2026 on a weak note, as the peso repeatedly hit record lows against the US dollar and stocks struggled amid persistent economic and political uncertainties.",
+      "date": "2026-12-29T13:27:02+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/10/US-dollar-currency-3-300x200.jpg"
+    },
+    {
+      "title": "Business sector bares legislative wishlist for 2027",
+      "link": "https://bworldonline.com/top-stories/2026/12/29/803850/business-sector-bares-legislative-wishlist-for-2027/",
+      "description": "PHILIPPINE BUSINESS groups urged Congress to swiftly pass bills that seeks to simplify taxation, improve customs procedures, and lower power costs amid the uncertain economic and political environment in 2027.",
+      "date": "2026-12-29T13:26:02+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/07/Makati-building-300x200.jpg"
+    },
+    {
+      "title": "Airlines seen facing sustained cost pressures in 2027",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803767/airlines-seen-facing-sustained-cost-pressures-in-2027/",
+      "description": "PHILIPPINE CARRIERS are expected to carry into 2027 the cost pressures that weighed on the industry in 2026, with elevated jet fuel prices, a weaker peso, and subdued consumer purchasing power threatening profitability even as passenger and capacity growth continue.",
+      "date": "2026-12-29T13:25:05+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/11/Airlines-300x200.jpg"
+    },
+    {
+      "title": "SEC audit rules risk low initial benchmarks — ICCP president",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803790/sec-audit-rules-risk-low-initial-benchmarks-iccp-president/",
+      "description": "THE Securities and Exchange Commission’s (SEC) proposed audit quality disclosure framework could produce low initial benchmarks because of manpower shortages and high staff turnover at some audit firms, Investment &#038; Capital Corp. of the Philippines (ICCP) President and Chief Operating Officer Jesus Mariano P. Ocampo said.",
+      "date": "2026-12-29T13:24:00+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2025/02/SEC-buillding-300x169.jpg"
+    },
+    {
+      "title": "Ayala Land eyes commercial assets, provincial housing for 2027 growth",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803764/ayala-land-eyes-commercial-assets-provincial-housing-for-2027-growth/",
+      "description": "AYALA LAND, Inc. (ALI) plans to focus 2027 investments on leasing and hospitality assets while selectively launching residential&#8230;",
+      "date": "2026-12-29T13:23:11+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Avidas-Amberfield-Settings-Cresendo-Tarlac-City-300x169.jpg"
+    },
+    {
+      "title": "Pacific Online joint venture wins P2.29-billion PCSO I-Lotto contract",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803789/pacific-online-joint-venture-wins-p2-29-billion-pcso-i-lotto-contract/",
+      "description": "PACIFIC Online Systems Corp. (POSC) and its joint venture partners have won a P2.29-billion contract from the Philippine&#8230;",
+      "date": "2026-12-29T13:22:35+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2022/08/PCSO-300x200.jpg"
+    },
+    {
+      "title": "Salesforce taps Philippine enterprises for Filipino, Taglish AI agents",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803788/salesforce-taps-philippine-enterprises-for-filipino-taglish-ai-agents/",
+      "description": "SALESFORCE is working with Philippine enterprises to roll out conversational artificial intelligence (AI) agents capable of handling customer&#8230;",
+      "date": "2026-12-29T13:22:32+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/04/Building-skyline-road-300x200.jpg"
+    },
+    {
+      "title": "Villar Group’s Brittany Hotel BGC ceases operations",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803787/villar-groups-brittany-hotel-bgc-ceases-operations/",
+      "description": "THE Villar Group’s Brittany Hotel BGC in Taguig City has ceased operations, with its management directing guests to&#8230;",
+      "date": "2026-12-29T13:22:29+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/THEBRITTANYHOTELS.COM_-300x200.jpg"
+    },
+    {
+      "title": "Meralco on standby for New Year celebrations",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803785/meralco-on-standby-for-new-year-celebrations/",
+      "description": "MANILA Electric Co. (Meralco) said its line crews and personnel would remain on standby during the New Year&#8230;",
+      "date": "2026-12-29T13:22:26+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2024/05/Meralco_LineMan-300x200.jpg"
+    },
+    {
+      "title": "Maharlika expecting start of sustainable returns in 2027",
+      "link": "https://bworldonline.com/economy/2026/12/29/803873/maharlika-expecting-start-of-sustainable-returns-in-2027/",
+      "description": "MAHARLIKA INVESTMENT Corp. (MIC) said it is expecting its returns to enter a sustainable phase in 2027 after&#8230;",
+      "date": "2026-12-29T13:21:49+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2024/11/MIC_Maharlika-Investment-Corp-logo-300x169.jpg"
+    },
+    {
+      "title": "El Niño damage estimate creeps up to P11.15 billion",
+      "link": "https://bworldonline.com/economy/2026/12/29/803872/el-nino-damage-estimate-creeps-up-to-p11-15-billion/",
+      "description": "AGRICULTURAL losses due to El Niño hit P11.15 billion as of Dec. 28, with corn and rice accounting&#8230;",
+      "date": "2026-12-29T13:21:34+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/09/Drought-El-Nino-300x200.jpg"
+    },
+    {
+      "title": "PlayTime Entertainment expands into non-gaming segments",
+      "link": "https://bworldonline.com/corporate/2026/12/29/803784/playtime-entertainment-expands-into-non-gaming-segments/",
+      "description": "PLAYTIME Entertainment expanded into digital content production, film, sports, music, fashion and pageantry in 2026 through partnerships and&#8230;",
+      "date": "2026-12-29T13:21:32+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/10/PlayTime-1-300x200.jpg"
+    },
+    {
+      "title": "AIIB loan policy changes signal path to cheaper, more flexible financing — DoF",
+      "link": "https://bworldonline.com/economy/2026/12/29/803871/aiib-loan-policy-changes-signal-path-to-cheaper-more-flexible-financing-dof/",
+      "description": "THE Asian Infrastructure Investment Bank’s (AIIB) new loan pricing scheme announced this month marks a possible opening to&#8230;",
+      "date": "2026-12-29T13:21:04+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2023/06/Asian-Infrastructure-Investment-Bank-AIIB-300x200.jpg"
+    },
+    {
+      "title": "Nine fishport development projects under contract",
+      "link": "https://bworldonline.com/economy/2026/12/29/803870/nine-fishport-development-projects-under-contract/",
+      "description": "NINE FISHPORT development projects are in the pipeline, part of a broader modernization drive for the fisheries industry,&#8230;",
+      "date": "2026-12-29T13:20:43+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Navotas-Fish-Port-300x200.jpg"
+    },
+    {
+      "title": "Japan provides ¥500M for healthcare in BARMM",
+      "link": "https://bworldonline.com/economy/2026/12/29/803869/japan-provides-%c2%a5500m-for-healthcare-in-barmm/",
+      "description": "THE PHILIPPINES has obtained a ¥500-million grant from Japan to upgrade medical equipment at government hospitals in the&#8230;",
+      "date": "2026-12-29T13:20:29+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/SM-foundation-300x200.jpg"
+    },
+    {
+      "title": "P859-million Catbalogan port contract awarded",
+      "link": "https://bworldonline.com/economy/2026/12/29/803868/p859-million-catbalogan-port-contract-awarded/",
+      "description": "THE Philippine Ports Authority (PPA) said it awarded an P858.73-million contract to develop a new port in Catbalogan,&#8230;",
+      "date": "2026-12-29T13:16:14+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2024/12/PPA-building-300x200.jpg"
+    },
+    {
+      "title": "ERC clears Meralco application to electrify Cagbalete Island",
+      "link": "https://bworldonline.com/economy/2026/12/29/803867/erc-clears-meralco-application-to-electrify-cagbalete-island/",
+      "description": "THE Energy Regulatory Commission (ERC) said it approved an application by Manila Electric Co. (Meralco) and the National&#8230;",
+      "date": "2026-12-29T13:15:39+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2024/06/sf_ERC-logo-OL-300x200.jpg"
+    },
+    {
+      "title": "PCC proposes pricing adjustments to boost green energy auction bids",
+      "link": "https://bworldonline.com/economy/2026/12/29/803865/pcc-proposes-pricing-adjustments-to-boost-green-energy-auction-bids/",
+      "description": "THE Philippine Competition Commission (PCC) urged the Department of Energy (DoE) to adopt grid-specific pricing and keep ceiling&#8230;",
+      "date": "2026-12-29T13:15:17+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2021/12/PCC-logo-e1700152915531-300x179.jpg"
+    },
+    {
+      "title": "NCR retail price growth eases to 4.1% in Nov.",
+      "link": "https://bworldonline.com/economy/2026/12/29/803864/ncr-retail-price-growth-eases-to-4-1-in-nov/",
+      "description": "RETAIL PRICE growth of general goods in the National Capital Region (NCR) eased in November following a slowdown&#8230;",
+      "date": "2026-12-29T13:14:14+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/05/PG4-OL-300x200.jpg"
+    },
+    {
+      "title": "[Vantage Point] The company behind Brittany BGC’s shuttered doors",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-dusit-company-behind-villar-brittany-bgc-shuttered-doors/",
+      "description": "(1st UPDATE) Corporate disclosures throughout 2025 and 2026 reveal mounting liquidity pressures across the Villar Group, against the backdrop of a high-profile retreat from hospitality marked by the December 2026 closure of Brittany Hotel BGC in Taguig City",
+      "date": "2026-12-29T13:01:37+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/villar-paper-empire-december-9-2026.jpg?resize=75%2C75&crop=413px%2C0px%2C1080px%2C1080px"
+    },
+    {
+      "title": "House races to pass economic reforms before 2028 election season begins",
+      "link": "https://bworldonline.com/the-nation/2026/12/29/803818/house-races-to-pass-economic-reforms-before-2028-election-season-begins/",
+      "description": "THE House of Representatives is accelerating deliberations on priority economic legislation ahead of the 2028 elections, as lawmakers seek to pass key reforms before campaigning begins to dominate their attention.",
+      "date": "2026-12-29T12:42:10+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/12/congress-300x200.jpg"
+    },
+    {
+      "title": "House eyes stricter checks on education budget and reforms",
+      "link": "https://bworldonline.com/the-nation/2026/12/29/803820/house-eyes-stricter-checks-on-education-budget-and-reforms/",
+      "description": "THE House of Representatives will prioritize oversight of education reforms next year, starting with a review of teacher&#8230;",
+      "date": "2026-12-29T12:41:12+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2022/05/classroom-teacher-students-300x200.jpg"
+    },
+    {
+      "title": "DoLE assumes jurisdiction over AirAsia dispute to avert disruptions",
+      "link": "https://bworldonline.com/the-nation/2026/12/29/803834/dole-assumes-jurisdiction-over-airasia-dispute-to-avert-disruptions/",
+      "description": "THE Department of Labor and Employment (DoLE) has stepped in to mediate a labor dispute at AirAsia Philippines, ordering a halt to retrenchments and a planned strike to prevent flight disruptions during the holiday season.",
+      "date": "2026-12-29T12:40:29+00:00",
+      "source": "BusinessWorld",
+      "category": "business",
+      "image": "https://bworldonline.com/wp-content/uploads/2026/04/AirAsia-300x200.jpg"
+    },
+    {
+      "title": "The Year of Accountability: Unpacking politics and justice in 2026",
+      "link": "https://www.rappler.com/voices/thought-leaders/year-accountability-unpacking-politics-justice-2026/",
+      "description": "Here's some real talk from our reporters about the year that saw some of the country's most powerful people answer for their alleged crimes",
+      "date": "2026-12-29T11:58:54+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Villars’ Brittany Hotel BGC shuts down",
+      "link": "https://www.rappler.com/business/villar-brittany-hotel-bgc-shuts-down-december-29-2026/",
+      "description": "(1st UPDATE) Opened just two and a half years ago, the closure of the Villar family's Brittany Hotel in upscale BGC is another sign of the troubles facing the Villars' property empire",
+      "date": "2026-12-29T11:54:28+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-29-at-6.25.50-PM.png?resize=75%2C75&crop_strategy=attention"
+    },
+    {
+      "title": "Holy Chow! Pope Leo welcomes new puppy Max into his household",
+      "link": "https://www.rappler.com/world/europe/pope-leo-xiv-welcomes-new-puppy-household/",
+      "description": "Max was born on June 19, the anniversary of Leo's ordination as a priest, while his name was inspired by the Latin title Pontifex Maximus, traditionally associated with the papacy",
+      "date": "2026-12-29T11:23:58+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "DOLE chief Tolentino takes jurisdiction over AirAsia labor dispute",
+      "link": "https://www.rappler.com/business/labor-secretary-francis-tolentino-jurisdiction-airasia-labor-dispute/",
+      "description": "Labor Secretary Francis Tolentino steps in as the AirAsia Philippines Pilots Union plans a strike over the retrenchment of 96 of the airline's pilots",
+      "date": "2026-12-29T10:55:37+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "CIDG refers hazing raps vs 35 individuals over over Basti Roque's death",
+      "link": "https://www.philstar.com/headlines/2026/12/29/2579845/cidg-refers-hazing-raps-vs-35-individuals-over-over-basti-roques-death",
+      "description": "According to a OneNews report, CIDG Director Alexander Morico II on Tuesday, December 29, said that individuals who may face charges include members of the Upsilon Sigma Phi fraternity.",
+      "date": "2026-12-29T09:49:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
     {
       "title": "DOJ to appeal murder, terrorism financing acquittals on Teves",
       "link": "https://www.philstar.com/headlines/2026/12/29/2579840/doj-appeal-murder-terrorism-financing-acquittals-teves",
@@ -9,15 +369,6 @@
       "source": "Philstar.com",
       "category": "news",
       "image": ""
-    },
-    {
-      "title": "A winning finish to 2026 for Araneta Hotels, Inc. as laurels come home to the City of Firsts",
-      "link": "https://bworldonline.com/spotlight/2026/12/29/803763/a-winning-finish-to-2026-for-araneta-hotels-inc-as-laurels-come-home-to-the-city-of-firsts/",
-      "description": "Stop for coffee at ibis Styles Manila Araneta City and you might come across an exhibition by an&#8230;",
-      "date": "2026-12-29T09:00:53+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/AHI-Mgt-team-OL-300x200.gif"
     },
     {
       "title": "Cuba strikes underline a Trump return to quasi‑feudal imperialism in Latin America",
@@ -38,15 +389,6 @@
       "image": "https://www.rappler.com/tachyon/2026/12/Pamarawan-fishers-1.jpg?resize=75%2C75&crop_strategy=attention"
     },
     {
-      "title": "Probe of fatal mass stabbing in Florida reveals history of domestic violence",
-      "link": "https://bworldonline.com/world/2026/12/29/803751/probe-of-fatal-mass-stabbing-in-florida-reveals-history-of-domestic-violence/",
-      "description": "THE FLORIDA man charged with murder in the stabbing deaths of his estranged wife and three of their&#8230;",
-      "date": "2026-12-29T07:59:11+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2022/11/crime-scene-tape-300x200.jpg"
-    },
-    {
       "title": "TAPOS NA; SIMULA NA | Ang boto ng Bangsamoro",
       "link": "https://www.rappler.com/video/documentaries/bangsamoro-parliamentary-elections-barmm-2026/",
       "description": "Dokumentaryo ng kauna-unahang parliamentary elections ng Bangsamoro",
@@ -56,33 +398,6 @@
       "image": ""
     },
     {
-      "title": "NBI chief Matibag questions head injuries in alleged hazing of Basti Roque",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579831/nbi-chief-matibag-questions-head-injuries-alleged-hazing-basti-roque",
-      "description": "Speaking in a press briefing on Monday, December 28, Matibag questioned why Roque sustained head injuries if the incident involved hazing paddles, which are traditionally directed at a different part of the body.",
-      "date": "2026-12-29T07:57:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Trump’s Taiwan remarks raise concerns over US policy shift",
-      "link": "https://bworldonline.com/world/2026/12/29/803748/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift/",
-      "description": "TAIPEI — US President Donald Trump’s description of Taiwan as part of China has raised alarm in Taipei&#8230;",
-      "date": "2026-12-29T07:47:22+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2025/12/Taiwan-2025-10-08T144207Z_1109701274_RC2L7HA2R0XF_RTRMADP_3_TAIWAN-POLITICS-300x200.jpg"
-    },
-    {
-      "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
-      "link": "https://bworldonline.com/world/2026/12/29/803746/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says/",
-      "description": "SEOUL — North Korea stole virtual assets to the tune of 9.3 trillion won ($6.95 billion) from overseas&#8230;",
-      "date": "2026-12-29T07:40:59+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2023/11/North-Korea-flag-CYBER-JUMPCLOUD-300x188.jpg"
-    },
-    {
       "title": "Cavite town remembers fallen 200-year-old landmark",
       "link": "https://www.rappler.com/people/human-interest/mendez-cavite-200-year-old-balite-tree-landmark/",
       "description": "For centuries, the balite tree stood tall as a witness to the town’s life, becoming a symbol of protection and a cherished part of the identity of Mendez, Cavite",
@@ -90,321 +405,6 @@
       "source": "Rappler",
       "category": "news",
       "image": "https://www.rappler.com/tachyon/2026/12/Mendez-Cavite-Balite-tree-from-the-LGU.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "Philippines groups denounce US attack on Cuba, recall shared history",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579825/philippines-groups-denounce-us-attack-cuba-recall-shared-history",
-      "description": "The Philippines-Cuba Friendship Association criticized Manila&#39;s response, while other organizations called for diplomacy and respect for Cuban sovereignty.",
-      "date": "2026-12-29T06:56:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Inflation seen cooling as Philippines closes out 2026",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579818/inflation-seen-cooling-philippines-closes-out-2026",
-      "description": "Lower pump prices and cheaper rice and vegetables are expected to help ease inflation in December.",
-      "date": "2026-12-29T06:31:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "UnionDigital customers lose banking access during Christmas",
-      "link": "https://www.rappler.com/business/uniondigital-bank-outage-christmas/",
-      "description": "(1st UPDATE) UnionDigital says it is rolling out a phased program for customers to transfer their money to a nominated bank account while it works on restoring its app",
-      "date": "2026-12-29T06:10:28+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/12/9819.jpg?resize=75%2C75&crop_strategy=attention"
-    },
-    {
-      "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
-      "link": "https://bworldonline.com/technology/2026/12/29/803735/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows/",
-      "description": "THE US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China’s&#8230;",
-      "date": "2026-12-29T05:50:49+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/cxmt-booth-300x168.jpg"
-    },
-    {
-      "title": "Palace declares new local holidays in several areas for January, February 2027",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579821/palace-declares-new-local-holidays-several-areas-january-february-2027",
-      "description": "In a statement on Tuesday, December 29, the Presidential Communications Office said that there will be new local holidays in Santa Rosa City, Laguna; Tarlac City; Lipa City, Batangas; Mabalacat City, Pampanga; the Municipality of Katipunan in Zamboanga del Norte and the province of Bulacan.",
-      "date": "2026-12-29T05:47:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "ABS-CBN gets SEC nod for its P6-B rescue, but P2-B remains unpaid",
-      "link": "https://www.rappler.com/business/abs-cbn-gets-sec-nod-six-billion-peso-rescue-two-remains-unpaid/",
-      "description": "Four of ABS-CBN's five rescuers have fulfilled their financial commitments. Now the clock is on the fifth.",
-      "date": "2026-12-29T05:17:36+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/08/ABS-CBN-IC-Holdings-August-17-2026.jpg?resize=75%2C75&crop=286px%2C0px%2C720px%2C720px"
-    },
-    {
-      "title": "DPWH investigates officials over allegedly manipulated project photos",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579816/dpwh-investigates-officials-over-allegedly-manipulated-project-photos",
-      "description": "The Department of Public Works and Highways is investigating its own officials over allegations that they submitted manipulated or duplicate photos as supporting documents for government projects.",
-      "date": "2026-12-29T05:01:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Volunteer Network of delivery riders partners with Caritas Manila for Noche Buena distribution",
-      "link": "https://bworldonline.com/spotlight/2026/12/29/803729/volunteer-network-of-delivery-riders-partners-with-caritas-manila-for-noche-buena-distribution/",
-      "description": "A volunteer network of delivery riders is helping 150 families in Metro Manila share a Christmas Eve meal&#8230;",
-      "date": "2026-12-29T05:00:54+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Grab1-OL-300x200.gif"
-    },
-    {
-      "title": "2026 marks a new era of climate governance…or is it?",
-      "link": "https://www.rappler.com/voices/thought-leaders/2026-new-era-climate-governance/",
-      "description": "No matter how good policies are, they need to result in lower vulnerabilities and enhanced capacities for indigenous peoples, women, youth, and farmers, among others, to continue pursuing development in the era of the climate crisis",
-      "date": "2026-12-29T05:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "UK watchdog tells consumers not to share bank details with AI agents",
-      "link": "https://bworldonline.com/technology/2026/12/29/803725/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents/",
-      "description": "LONDON — Britain’s financial watchdog on Tuesday warned consumers against sharing banking passwords or login details with AI&#8230;",
-      "date": "2026-12-29T04:46:58+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2025/09/artificial-intelligence-AI-300x200.jpg"
-    },
-    {
-      "title": "‘Harry Potter’ TV series brings record audience to HBO",
-      "link": "https://bworldonline.com/arts-and-leisure/2026/12/29/803723/harry-potter-tv-series-brings-record-audience-to-hbo/",
-      "description": "LOS ANGELES — The first episode of HBO’s new “Harry Potter” TV series brought in 46.8 million viewers&#8230;",
-      "date": "2026-12-29T04:41:13+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/harry-potter-alastair-stout-dominic-mclaughlin-300x169.jpg"
-    },
-    {
-      "title": "BFP deploys 42,336 personnel to prevent New Year fires",
-      "link": "https://bworldonline.com/the-nation/2026/12/29/803720/bfp-deploys-42336-personnel-to-prevent-new-year-fires/",
-      "description": "THE Bureau of Fire Protection (BFP) has placed its nationwide operations under Code Red or Full Alert until&#8230;",
-      "date": "2026-12-29T04:35:51+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/bureau-fire-protection-fire-trucks-300x200.jpg"
-    },
-    {
-      "title": "BSP says inflation likely eased in December",
-      "link": "https://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december/",
-      "description": "LOWER PRICES of fuel, rice, and vegetables may have extended the Philippines’ disinflation in December, but lingering price pressures likely held the headline print still well above the Bangko Sentral ng Pilipinas’ (BSP) target.",
-      "date": "2026-12-29T04:29:18+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/10/Christmas-Lantern-Carriedo-300x200.jpg"
-    },
-    {
-      "title": "Supreme Court: Corporations can be public figures in libel cases",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579812/supreme-court-corporations-can-be-public-figures-libel-cases",
-      "description": "The ruling upheld a Catanduanes publisher&#39;s conviction while introducing guidelines on moral damages for corporations harmed by defamatory statements.",
-      "date": "2026-12-29T04:18:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "After slow start, Maharlika Fund to speed up investments in 2027",
-      "link": "https://www.rappler.com/business/maharlika-investment-corporation-2027-outlook/",
-      "description": "'We want to accelerate investment deployment in 2027, but not at the expense of the quality of our investments,' Maharlika Investment Corporation president and CEO Angel Ignacio says",
-      "date": "2026-12-29T04:16:17+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2023/11/TL-Maharlika-CEO-nov-24-2023.jpg?resize=75%2C75&crop=101px%2C0px%2C720px%2C720px"
-    },
-    {
-      "title": "Can Ramon Ang’s plan to use Semirara coal locally lower electricity bills?",
-      "link": "https://www.rappler.com/business/ramon-ang-semirara-coal-electricity-bill/",
-      "description": "Energy Secretary Sharon Garin says using Semirara's coal locally could cut shipping and insurance costs, but at the same time, the need to blend it with higher-grade coal could drive up expenses",
-      "date": "2026-12-29T04:03:21+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Philippines 13th largest source of new immigrants to 38 wealthy countries",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579814/philippines-13th-largest-source-new-immigrants-38-wealthy-countries",
-      "description": "A report on international migration by the Organization for Economic Cooperation and Development showed that Filipinos who became new immigrants to the OECD bloc of 38 countries reached over 163,000 in 2025.",
-      "date": "2026-12-29T03:59:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Is the US attack on Cuba legal?",
-      "link": "https://www.rappler.com/world/us-canada/things-to-know-legality-united-attack-cuba/",
-      "description": "Hakeem Jeffries, who is set to become the speaker of the US House, says that the House can and will take action to stop the 'reckless and costly military adventurism'",
-      "date": "2026-12-29T03:41:14+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Philippines urges restraint after US bombs Cuba",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579806/philippines-urges-restraint-after-us-bombs-cuba",
-      "description": "The Philippines has invoked the UN Charter but stops short of condemning US strikes on Cuba.",
-      "date": "2026-12-29T02:49:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "link": "https://bworldonline.com/technology/2026/12/29/803712/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/",
-      "description": "FOR YEARS AI researchers have warned the public about the risks of reckless AI development, increasingly in apocalyptic&#8230;",
-      "date": "2026-12-29T01:46:01+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/09/anthropic-dario-amodei-300x200.jpg"
-    },
-    {
-      "title": "Trump calls Cuba ‘direct threat’ to US after ordering overnight strikes on Havana",
-      "link": "https://bworldonline.com/world/2026/12/29/803709/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana/",
-      "description": "PALM BEACH, Florida/HAVANA — US warplanes bombed military facilities in Cuba&#8217;s capital Havana in the early hours of&#8230;",
-      "date": "2026-12-29T01:30:24+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/CUBA-CRISIS-USA-300x200.webp"
-    },
-    {
-      "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
-      "link": "https://bworldonline.com/world/2026/12/29/803705/cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/",
-      "description": "UNITED NATIONS — Cuba&#8217;s Permanent Representative to the United Nations, Ernesto Soberon Guzman, called on Monday for emergency&#8230;",
-      "date": "2026-12-29T01:27:41+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/CUBA-300x203.webp"
-    },
-    {
-      "title": "Hasina says Bangladesh barred her entry as clashes kill seven",
-      "link": "https://bworldonline.com/world/2026/12/29/803702/hasina-says-bangladesh-barred-her-entry-as-clashes-kill-seven/",
-      "description": "BENAPOLE, Bangladesh — Bangladesh&#8217;s ousted prime minister, Sheikh Hasina, said she had been barred from returning home from&#8230;",
-      "date": "2026-12-29T01:26:51+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2022/12/Dhaka-Bangladesh-man-300x200.jpg"
-    },
-    {
-      "title": "Filipinos who say quality of life improved rise slightly to 30% — SWS",
-      "link": "https://www.philstar.com/headlines/2026/12/29/2579803/filipinos-who-say-quality-life-improved-rise-slightly-30-sws",
-      "description": "The percentage of adult Filipinos who said their quality of life improved over the past year rose slightly in December 2026, while those who reported a decline decreased, according to the latest Social Weather Stations survey.",
-      "date": "2026-12-29T01:12:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Metrobank helps children build healthy saving habits through Young Savers Program",
-      "link": "https://bworldonline.com/spotlight/2026/12/29/803536/metrobank-helps-children-build-healthy-saving-habits-through-young-savers-program/",
-      "description": "Recognizing that good financial habits are best developed early in life, Metrobank is bringing financial education closer to&#8230;",
-      "date": "2026-12-28T16:02:04+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/Metrobank1-OL-300x199.gif"
-    },
-    {
-      "title": "Philippines’ twin deficits to widen in 2026 before narrowing in 2027",
-      "link": "https://bworldonline.com/top-stories/2026/12/28/803576/philippines-twin-deficits-to-widen-in-2026-before-narrowing-in-2027/",
-      "description": "THE PHILIPPINES could see its twin deficits widen this year before easing in 2027 as the economy’s persistent&#8230;",
-      "date": "2026-12-28T13:16:07+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/USA-TRUMP-TARIFFS-PHILIPPINES-300x200.jpg"
-    },
-    {
-      "title": "Peso sinks to new low vs US dollar",
-      "link": "https://bworldonline.com/top-stories/2026/12/28/803575/peso-sinks-to-new-low-vs-us-dollar/",
-      "description": "THE Philippine peso sank to a fresh record low against the US dollar on Monday, its 41st this&#8230;",
-      "date": "2026-12-28T13:16:04+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/US-dollar-currency-300x200.jpg"
-    },
-    {
-      "title": "Peso depreciation partly self-inflicted, not all about strong dollar — MUFG",
-      "link": "https://bworldonline.com/top-stories/2026/12/28/803574/peso-depreciation-partly-self-inflicted-not-all-about-strong-dollar-mufg/",
-      "description": "THE PESO has also taken a toll from the Philippines’ economic growth slump and wider current account gap, not just the strong dollar, MUFG Bank, Ltd., a member of the Japanese financial giant Mitsubishi UFJ Financial Group, said.",
-      "date": "2026-12-28T13:16:02+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/10/US-dollar-300x200.jpg"
-    },
-    {
-      "title": "AMRO sees narrower Philippine fiscal gap for 2026",
-      "link": "https://bworldonline.com/top-stories/2026/12/28/803573/amro-sees-narrower-philippine-fiscal-gap-for-2026/",
-      "description": "THE PHILIPPINES’ fiscal deficit may narrow this year, although slower than previously expected, as the government sustains its revenue collection and limits its capital spending, according to the ASEAN+3 Macroeconomic Research Office (AMRO).",
-      "date": "2026-12-28T13:16:00+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/edsa-road-repair-300x200.jpg"
-    },
-    {
-      "title": "Over 3.25M Filipino families faced food insecurity in 2026, PSA says",
-      "link": "https://bworldonline.com/the-nation/2026/12/28/803608/over-3-25m-filipino-families-faced-food-insecurity-in-2026-psa-says/",
-      "description": "MORE than 3.25 million Filipino families, or about one in ten households, struggled to put sufficient food on&#8230;",
-      "date": "2026-12-28T13:12:14+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2021/12/poverty-hunger-300x200.jpg"
-    },
-    {
-      "title": "VP Sotto a ‘double-edged sword’ to Marcos admin, analyst says",
-      "link": "https://bworldonline.com/the-nation/2026/12/28/803578/vp-sotto-a-double-edged-sword-to-marcos-admin/",
-      "description": "VICE-PRESIDENT (VP) Vicente “Tito” C. Sotto III may have offered immediate stability to the administration of President Ferdinand R. Marcos, Jr. upon his assumption, though it also fueled the Dutertes’ narrative of political prosecution, an analyst said.",
-      "date": "2026-12-28T13:11:45+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/211226_TITO-SOTTO-AS-VP-JR-17-300x200.png"
-    },
-    {
-      "title": "House may approve measure reforming party-list system in first quarter",
-      "link": "https://bworldonline.com/the-nation/2026/12/28/803589/house-may-approve-measure-reforming-party-list-system-in-first-quarter/",
-      "description": "THE House of Representatives will likely pass its proposed Party-List Reform Act in the first quarter of 2027, ahead of the filing of certificates of candidacy (CoC) for the 2028 elections.",
-      "date": "2026-12-28T13:10:38+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2024/12/House-congress-300x200.jpg"
-    },
-    {
-      "title": "Energy department exploring ways to continue fuel subsidy next year",
-      "link": "https://bworldonline.com/the-nation/2026/12/28/803607/energy-department-exploring-ways-to-continue-fuel-subsidy-next-year/",
-      "description": "THE Department of Energy (DoE) is exploring arrangements to continue the fuel assistance to the transportation sector as&#8230;",
-      "date": "2026-12-28T13:09:34+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2021/10/gasoline-station-300x200.jpg"
-    },
-    {
-      "title": "Group: Junk Lumad child abuse case",
-      "link": "https://bworldonline.com/the-nation/2026/12/28/803606/group-junk-lumad-child-abuse-case/",
-      "description": "FORMER lawmakers Saturnino “Satur” C. Ocampo and Francisca “France” L. Castro, together with the Makabayan bloc and its&#8230;",
-      "date": "2026-12-28T13:09:23+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/12/sc-protest-300x200.jpg"
-    },
-    {
-      "title": "Nearly 3 in 4 hopeful about 2027",
-      "link": "https://bworldonline.com/the-nation/2026/12/28/803605/nearly-3-in-4-hopeful-about-2027/",
-      "description": "MORE than half, or 55% of adult Filipinos described 2026 as a difficult year, but nearly three in&#8230;",
-      "date": "2026-12-28T13:08:45+00:00",
-      "source": "BusinessWorld",
-      "category": "business",
-      "image": "https://bworldonline.com/wp-content/uploads/2026/11/Baclaran-Market-300x200.jpg"
     }
   ]
 }
