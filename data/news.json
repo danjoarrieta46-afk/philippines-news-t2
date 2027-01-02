@@ -1,6 +1,78 @@
 {
-  "updated": "2027-01-02T05:42:05.006285+00:00",
+  "updated": "2027-01-02T13:05:38.695673+00:00",
   "items": [
+    {
+      "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+      "link": "https://www.rappler.com/world/middle-east/air-travel-chaos-spreads-renewed-united-states-iran-hostilities/",
+      "description": "Skies over Iran, Iraq, Israel, Jordan, Lebanon, and Syria were empty, maps by flight-tracking service Flightradar24 shows",
+      "date": "2027-01-02T13:02:13+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "PAL, Cebu Pacific cancel Middle East flights amid renewed US-Israel strikes on Iran",
+      "link": "https://www.rappler.com/business/flight-cancellations-us-israel-strikes-iran-january-2027/",
+      "description": "Renewed tension in the Middle East affect flights from Dubai and Doha to Manila and vice versa on January 2 and 3",
+      "date": "2027-01-02T10:49:03+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "The Philippines’ new spy law goes too far. And not far enough.",
+      "link": "https://www.rappler.com/voices/thought-leaders/philippines-spy-law-new-espionage-act/",
+      "description": "The New Espionage Act would make spies easier to arrest and harder to convict. The Senate can fix that.",
+      "date": "2027-01-02T09:50:41+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Philippine Embassy in Israel suspends consular services, warns Pinoys amid Iran attacks",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580548/philippine-embassy-israel-suspends-consular-services-warns-pinoys-amid-iran-attacks",
+      "description": "The Philippine Embassy in Tel Aviv will suspend consular services on Monday, January 4, following the latest security developments in Israel amid its conflict with Iran.",
+      "date": "2027-01-02T09:27:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Marcos urged to veto P500 billion in questionable funding in 2027 budget",
+      "link": "https://www.rappler.com/philippines/marcos-urged-veto-items-proposed-budget-2027/",
+      "description": "Social Watch Philippines says the questioned items include P101.3 billion in funds under the control and discretion of the Office of the President",
+      "date": "2027-01-02T09:15:34+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": "https://www.rappler.com/tachyon/2026/10/duterte-good-for-business-October-14-2026.jpg?resize=75%2C75&crop=182px%2C0px%2C720px%2C720px"
+    },
+    {
+      "title": "3 deaths, 802 injuries due to firecrackers in 2027 New Year revelry — DOH",
+      "link": "https://www.rappler.com/philippines/doh-firecracker-related-injuries-deaths-new-year-january-2-2027/",
+      "description": "The DOH says the tally is 33.89% higher than the 599 firecracker-related injuries recorded during the same period in 2026",
+      "date": "2027-01-02T07:44:54+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "US restricts China’s access to AI chips following Nvidia scandal",
+      "link": "https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/",
+      "description": "Trump allows legislation tightening Chinese access to US chip technology to become law, risking renewed trade tensions and potential retaliation from Beijing",
+      "date": "2027-01-02T07:19:49+00:00",
+      "source": "Rappler",
+      "category": "news",
+      "image": ""
+    },
+    {
+      "title": "Over 73,000 fake overseas job ads removed in 2026 — DMW",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580539/over-73000-fake-overseas-job-ads-removed-2026-dmw",
+      "description": "The DMW said it worked with Meta Philippines and TikTok Philippines to take down 73,134 fraudulent job advertisements throughout 2026.",
+      "date": "2027-01-02T06:32:00+00:00",
+      "source": "Philstar.com",
+      "category": "news",
+      "image": ""
+    },
     {
       "title": "Trump cites alleged Iranian fentanyl threat to justify new airstrikes",
       "link": "https://www.rappler.com/world/middle-east/trump-alleged-iranian-fentanyl-threat-justify-new-airstrikes/",
@@ -38,15 +110,6 @@
       "image": "https://www.rappler.com/tachyon/2026/03/2026-03-08T233924Z_612463084_RC2N0KAV6O4X_RTRMADP_3_IRAN-CRISIS-LEADER-scaled.jpg?resize=75%2C75&crop=24px%2C0px%2C1707px%2C1707px"
     },
     {
-      "title": "LIST: January 2027 special non-working days in PH provinces, cities, towns",
-      "link": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/",
-      "description": "Here are the January 2027 special non-working days in various localities, as proclaimed by the President",
-      "date": "2027-01-02T03:19:10+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
       "title": "11-year-old boy among 2 fireworks deaths; DOH logs 802 injuries",
       "link": "https://www.philstar.com/headlines/2027/01/02/2580529/11-year-old-boy-among-2-fireworks-deaths-doh-logs-802-injuries",
       "description": "An 11-year-old boy was among two people who died from fireworks-related injuries during the holiday season, as the Department of Health (DOH) recorded 802 cases nationwide following the New Year celebrations.",
@@ -54,24 +117,6 @@
       "source": "Philstar.com",
       "category": "news",
       "image": ""
-    },
-    {
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "link": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
-      "description": "Israeli military says early on Saturday, January 2, it had identified missiles launched from Iran towards Israel",
-      "date": "2027-01-02T01:22:14+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "[Vantage Point] Nuvali’s malls: Who pays for progress?",
-      "link": "https://www.rappler.com/voices/thought-leaders/nuvali-sm-ayala-malls-who-pays-for-traffic-progress/",
-      "description": "Bumper-to-bumper crawl along Santa Rosa–Tagaytay Road raises an uncomfortable question: how much of this prosperity is consumed by congestion?",
-      "date": "2027-01-02T01:02:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": "https://www.rappler.com/tachyon/2026/10/4-SANTA-ROSA-TITANS-3-OCT-2-2026.jpg?resize=75%2C75&crop=409px%2C0px%2C1080px%2C1080px"
     },
     {
       "title": "Ombudsman filed 81 cases amid flood control probe in 2026",
@@ -133,51 +178,6 @@
       "description": "Senators yesterday greeted 2027 with hope that the country will be better off this new year in terms of economy and governance.",
       "date": "2027-01-01T16:00:00+00:00",
       "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Air quality hits emergency levels on New Year",
-      "link": "https://www.philstar.com/headlines/2027/01/02/2580438/air-quality-hits-emergency-levels-new-year",
-      "description": "The country reached &ldquo;emergency&rdquo; levels of air quality on the first day of 2027, according to the Department of Environment and Natural Resources.",
-      "date": "2027-01-01T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "3 New Year babies delivered at Manila’s Fabella hospital",
-      "link": "https://www.philstar.com/headlines/2027/01/02/2580441/3-new-year-babies-delivered-manilas-fabella-hospital",
-      "description": "Three babies, a girl and two boys, were born at the Dr. Jose Fabella Memorial Hospital in Manila as the country welcomed the new year yesterday.",
-      "date": "2027-01-01T16:00:00+00:00",
-      "source": "Philstar.com",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Sotto vows he won’t be a burden to Marcos | The wRap",
-      "link": "https://www.rappler.com/video/daily-wrap/january-1-2027/",
-      "description": "Today’s headlines: Tito Sotto, HIV in the Philippines, Donald Trump",
-      "date": "2027-01-01T14:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "link": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
-      "description": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
-      "date": "2027-01-01T12:00:00+00:00",
-      "source": "Rappler",
-      "category": "news",
-      "image": ""
-    },
-    {
-      "title": "Pope warns against ‘worship of power’ in New Year homily",
-      "link": "https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/",
-      "description": "'Throughout the world today we feel a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee,' Pope Leo says",
-      "date": "2027-01-01T11:00:00+00:00",
-      "source": "Rappler",
       "category": "news",
       "image": ""
     },
